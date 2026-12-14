@@ -1,0 +1,2753 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#3B1F17" />
+        <title>
+            Janjona — Jana Safaa | Digital Marketing &amp; Content Creator
+        </title>
+        <meta
+            name="description"
+            content="The creative portfolio of Jana Mohamed Safaa, known as Janjona: digital marketing, content creation, reels, campaigns, and visual storytelling."
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=DM+Serif+Display:ital@0;1&amp;family=Great+Vibes&amp;display=swap"
+            rel="stylesheet"
+        />
+        <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js"></script>
+        <style>
+            :root {
+                --brown: #3b1f17;
+                --pink: #e8a8b5;
+                --cream: #f6ebdd;
+                --red: #b5121b;
+                --ink: #3b1f17;
+                --shadow:
+                    0 15px 0 rgba(59, 31, 23, 0.13),
+                    0 25px 45px rgba(59, 31, 23, 0.15);
+            }
+            * {
+                box-sizing: border-box;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                margin: 0;
+                background: var(--cream);
+                color: var(--ink);
+                font-family: "DM Sans", sans-serif;
+                line-height: 1.55;
+                overflow-x: hidden;
+            }
+            button,
+            input {
+                font-family: "DM Sans", sans-serif;
+            }
+            button {
+                cursor: pointer;
+            }
+            a {
+                color: inherit;
+            }
+            a:focus-visible,
+            button:focus-visible,
+            summary:focus-visible {
+                outline: 3px solid var(--red);
+                outline-offset: 4px;
+            }
+            img {
+                display: block;
+                max-width: 100%;
+            }
+            h1,
+            h2,
+            h3,
+            p {
+                margin-top: 0;
+            }
+            h1,
+            h2,
+            .display {
+                font-family: "DM Serif Display", serif;
+                font-weight: 400;
+                line-height: 0.94;
+                letter-spacing: -0.045em;
+            }
+            h2 {
+                font-size: clamp(3.7rem, 9vw, 9rem);
+            }
+            h3 {
+                font-family: "DM Serif Display", serif;
+                font-size: clamp(1.8rem, 3vw, 3rem);
+                font-weight: 400;
+                line-height: 1.05;
+            }
+            p {
+                max-width: 65ch;
+            }
+            .script {
+                font-family: "Great Vibes", cursive;
+                font-weight: 400;
+                line-height: 1;
+            }
+            .eyebrow,
+            .stamp,
+            .micro {
+                font-size: 0.72rem;
+                letter-spacing: 0.16em;
+                text-transform: uppercase;
+                font-weight: 700;
+            }
+            .micro {
+                font-size: 0.65rem;
+            }
+            .paper {
+                background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.11'/%3E%3C/svg%3E");
+                background-blend-mode: multiply;
+            }
+            .section {
+                position: relative;
+                padding: clamp(85px, 11vw, 160px)
+                    max(5vw, calc((100vw - 1400px) / 2));
+                isolation: isolate;
+            }
+            .section > * {
+                position: relative;
+                z-index: 1;
+            }
+            .section-dark {
+                background-color: var(--brown);
+                color: var(--cream);
+            }
+            .section-cream {
+                background-color: var(--cream);
+            }
+            .section-pink {
+                background-color: var(--pink);
+            }
+            .section-red {
+                background-color: var(--red);
+                color: var(--cream);
+            }
+            .section-dark.paper,
+            .section-cream.paper,
+            .section-pink.paper,
+            .section-red.paper {
+                background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.11'/%3E%3C/svg%3E");
+            }
+            .section:not(.hero)::before {
+                content: "";
+                position: absolute;
+                top: -9px;
+                left: 0;
+                width: 100%;
+                height: 18px;
+                background: inherit;
+                clip-path: polygon(
+                    0 40%,
+                    3% 15%,
+                    7% 61%,
+                    12% 24%,
+                    18% 64%,
+                    23% 22%,
+                    29% 59%,
+                    36% 16%,
+                    43% 62%,
+                    50% 24%,
+                    57% 65%,
+                    64% 19%,
+                    70% 55%,
+                    77% 21%,
+                    84% 65%,
+                    91% 26%,
+                    96% 54%,
+                    100% 28%,
+                    100% 100%,
+                    0 100%
+                );
+                z-index: 2;
+            }
+            .wrap {
+                max-width: 1400px;
+                margin: auto;
+            }
+            .topnav {
+                position: fixed;
+                z-index: 50;
+                top: 18px;
+                left: 50%;
+                transform: translateX(-50%);
+                width: min(94%, 1040px);
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 9px 11px 9px 22px;
+                background: rgba(246, 235, 221, 0.96);
+                border: 1px solid var(--brown);
+                border-radius: 100px;
+                box-shadow: 0 6px 0 rgba(59, 31, 23, 0.2);
+                backdrop-filter: blur(12px);
+            }
+            .brand {
+                font-family: "DM Serif Display", serif;
+                font-size: 1.4rem;
+                text-decoration: none;
+                white-space: nowrap;
+            }
+            .brand span {
+                color: var(--red);
+            }
+            .navlinks {
+                display: flex;
+                align-items: center;
+                gap: 3px;
+            }
+            .navlinks a {
+                text-decoration: none;
+                padding: 9px 12px;
+                font-size: 0.77rem;
+                font-weight: 700;
+                border-radius: 30px;
+            }
+            .navlinks a:hover,
+            .navlinks a:focus-visible {
+                background: var(--pink);
+            }
+            .navlinks .nav-contact {
+                background: var(--red);
+                color: white;
+                padding: 10px 20px;
+            }
+            .menu-toggle {
+                display: none;
+                border: 0;
+                background: transparent;
+                color: var(--brown);
+                padding: 8px;
+            }
+            .hero {
+                min-height: min(900px, 100svh);
+                min-height: max(720px, 100svh);
+                display: flex;
+                align-items: center;
+                padding-top: 120px;
+                padding-bottom: 65px;
+                overflow: hidden;
+            }
+            /* Faded hero photo behind the whole hero section.
+               Change --hero-bg-opacity to make it stronger or softer. */
+            .hero::before {
+                content: "";
+                position: absolute;
+                inset: 0;
+                z-index: 0;
+                background: var(--hero-bg, none) center / cover no-repeat;
+                opacity: var(--hero-bg-opacity, 0.2);
+                filter: saturate(0.7) blur(2px);
+                transform: scale(1.05);
+                pointer-events: none;
+            }
+            .hero-grid {
+                display: grid;
+                grid-template-columns: 1.05fr 0.95fr;
+                align-items: center;
+                width: 100%;
+                gap: 3vw;
+            }
+            .hero-copy {
+                z-index: 2;
+            }
+            .hero .eyebrow {
+                display: inline-block;
+                border: 1px solid currentColor;
+                border-radius: 100px;
+                padding: 10px 17px;
+                margin-bottom: 30px;
+            }
+            .hero h1 {
+                font-size: clamp(6rem, 14vw, 15rem);
+                margin: 0;
+                white-space: nowrap;
+                position: relative;
+                z-index: 2;
+            }
+            .hero .script {
+                color: var(--pink);
+                font-size: clamp(5.5rem, 11vw, 12rem);
+                transform: rotate(-8deg);
+                margin: -0.22em 0 -0.05em 17%;
+                position: relative;
+                z-index: 3;
+                text-shadow: 3px 5px 0 var(--brown);
+            }
+            .hero-sub {
+                font-size: clamp(1rem, 1.7vw, 1.35rem);
+                font-weight: 600;
+                border-top: 1px solid rgba(246, 235, 221, 0.5);
+                padding-top: 20px;
+                max-width: 540px;
+            }
+            .hero-art {
+                position: relative;
+                min-height: 570px;
+                display: grid;
+                place-items: center;
+            }
+            .photo-back {
+                position: absolute;
+                inset: 9% 9% 3% 9%;
+                background: var(--pink);
+                border-radius: 47% 47% 7px 7px;
+                transform: rotate(7deg);
+                box-shadow: var(--shadow);
+            }
+            .hero-photo {
+                position: relative;
+                width: 79%;
+                height: 525px;
+                object-fit: cover;
+                object-position: center;
+                border: 13px solid var(--cream);
+                border-bottom-width: 56px;
+                transform: rotate(-5deg);
+                box-shadow: 0 25px 35px rgba(0, 0, 0, 0.3);
+                filter: saturate(0.85);
+            }
+            .hero-photo-caption {
+                position: absolute;
+                bottom: 9%;
+                left: 17%;
+                color: var(--brown);
+                transform: rotate(-5deg);
+                font-family: "Great Vibes", cursive;
+                font-size: 2.5rem;
+            }
+            .sticker {
+                position: absolute;
+                display: grid;
+                place-items: center;
+                text-align: center;
+                border-radius: 50%;
+                font-weight: 700;
+                line-height: 1.1;
+                box-shadow: 5px 8px 0 rgba(0, 0, 0, 0.18);
+                z-index: 3;
+            }
+            .hero-sticker {
+                width: 135px;
+                height: 135px;
+                right: 0;
+                top: 7%;
+                background: var(--red);
+                color: white;
+                transform: rotate(13deg);
+                font-size: 0.85rem;
+                text-transform: uppercase;
+            }
+            .tape {
+                position: absolute;
+                width: 98px;
+                height: 27px;
+                background: rgba(246, 235, 221, 0.68);
+                transform: rotate(30deg);
+                z-index: 4;
+                top: 7%;
+                left: 14%;
+                box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            }
+            .sparkle {
+                position: absolute;
+                font-size: 3.5rem;
+                color: var(--pink);
+                z-index: 3;
+            }
+            .sparkle.one {
+                left: 0;
+                top: 37%;
+            }
+            .sparkle.two {
+                right: 2%;
+                bottom: 10%;
+                font-size: 2.2rem;
+            }
+            .scroll-cue {
+                position: absolute;
+                bottom: 32px;
+                left: 5vw;
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                font-size: 0.7rem;
+                letter-spacing: 0.15em;
+                text-transform: uppercase;
+                font-weight: 700;
+            }
+            .scroll-cue i {
+                width: 28px;
+                height: 28px;
+            }
+            .hook {
+                text-align: center;
+                min-height: 660px;
+                display: grid;
+                place-items: center;
+            }
+            .hook h2 {
+                max-width: 1100px;
+                margin: 0 auto;
+                font-size: clamp(4.3rem, 10.7vw, 11rem);
+            }
+            .hook .script {
+                font-size: clamp(4rem, 8vw, 8rem);
+                color: var(--red);
+                transform: rotate(-7deg);
+                margin: -0.03em 0 0;
+            }
+            .hook .eyebrow {
+                margin-bottom: 35px;
+            }
+            .doodle {
+                position: absolute;
+                font-size: 3rem;
+                opacity: 0.75;
+            }
+            .hook .doodle {
+                right: 9%;
+                top: 25%;
+                transform: rotate(18deg);
+            }
+            .about-grid {
+                display: grid;
+                grid-template-columns: 0.85fr 1.15fr;
+                gap: 8%;
+                align-items: center;
+            }
+            .about-collage {
+                position: relative;
+                min-height: 560px;
+            }
+            .about-collage img {
+                position: absolute;
+                width: 76%;
+                height: 440px;
+                object-fit: cover;
+                left: 10%;
+                top: 8%;
+                border: 12px solid white;
+                border-bottom-width: 50px;
+                transform: rotate(-7deg);
+                box-shadow: var(--shadow);
+            }
+            .about-collage .note {
+                position: absolute;
+                right: 0;
+                bottom: 5%;
+                max-width: 220px;
+                background: var(--red);
+                color: white;
+                padding: 23px;
+                transform: rotate(7deg);
+                box-shadow: var(--shadow);
+                font-family: "DM Serif Display", serif;
+                font-size: 1.4rem;
+                line-height: 1.1;
+            }
+            .about-copy p {
+                font-size: clamp(1.25rem, 2.15vw, 2rem);
+                line-height: 1.45;
+                max-width: 680px;
+            }
+            .about-copy .script {
+                color: var(--red);
+                font-size: 4.5rem;
+                margin-top: 30px;
+            }
+            .story-head {
+                display: flex;
+                justify-content: space-between;
+                align-items: end;
+                gap: 30px;
+            }
+            .story-head p {
+                max-width: 250px;
+            }
+            .timeline {
+                display: grid;
+                grid-template-columns: repeat(5, 1fr);
+                gap: 15px;
+                margin-top: 65px;
+            }
+            .chapter {
+                background: var(--cream);
+                color: var(--brown);
+                padding: 25px 22px 35px;
+                min-height: 300px;
+                box-shadow: 6px 8px 0 rgba(0, 0, 0, 0.18);
+                position: relative;
+                transform: rotate(var(--tilt, 0deg));
+            }
+            .chapter:nth-child(2) {
+                --tilt: 2deg;
+                background: var(--pink);
+            }
+            .chapter:nth-child(3) {
+                --tilt: -2deg;
+                background: var(--red);
+                color: white;
+            }
+            .chapter:nth-child(4) {
+                --tilt: 2deg;
+            }
+            .chapter:nth-child(5) {
+                --tilt: -2deg;
+                background: var(--pink);
+            }
+            .chapter-num {
+                font-family: "DM Serif Display", serif;
+                font-size: 4.5rem;
+                line-height: 1;
+                color: var(--red);
+                opacity: 0.85;
+            }
+            .chapter:nth-child(3) .chapter-num {
+                color: var(--cream);
+            }
+            .chapter h3 {
+                font-size: 1.8rem;
+                margin: 18px 0 10px;
+            }
+            .chapter p {
+                font-size: 0.92rem;
+                line-height: 1.5;
+            }
+            .education-layout {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 22px;
+                margin-top: 50px;
+            }
+            .edu-card {
+                border: 2px solid var(--brown);
+                padding: 40px;
+                min-height: 250px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                background: #fff8ef;
+                box-shadow: 8px 9px 0 var(--brown);
+            }
+            .edu-card:nth-child(2) {
+                background: var(--pink);
+                transform: rotate(2deg);
+            }
+            .edu-card h3 {
+                max-width: 450px;
+                margin: 25px 0 0;
+            }
+            .skills-layout {
+                display: grid;
+                grid-template-columns: 0.7fr 1.3fr;
+                gap: 7%;
+                align-items: start;
+            }
+            .skills-grid {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 14px;
+            }
+            .skill {
+                border: 1px solid rgba(246, 235, 221, 0.65);
+                border-radius: 120px;
+                min-height: 112px;
+                padding: 16px 20px;
+                display: flex;
+                align-items: center;
+                gap: 17px;
+                font-size: clamp(0.9rem, 1.4vw, 1.15rem);
+                font-weight: 700;
+            }
+            .skill:last-child {
+                grid-column: span 2;
+            }
+            .skill-icon {
+                width: 65px;
+                height: 65px;
+                flex: none;
+                background: var(--pink);
+                color: var(--brown);
+                border-radius: 50%;
+                display: grid;
+                place-items: center;
+                transform: rotate(-12deg);
+                box-shadow: 3px 4px 0 var(--red);
+            }
+            .skill-icon svg {
+                width: 29px;
+                height: 29px;
+            }
+            .software-row {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 17px;
+                margin-top: 55px;
+            }
+            .software {
+                flex: 1 1 160px;
+                min-height: 155px;
+                border: 2px solid var(--brown);
+                background: #fff9f0;
+                box-shadow: 6px 7px 0 var(--brown);
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 13px;
+                font-weight: 700;
+            }
+            .software:nth-child(even) {
+                transform: rotate(2deg);
+            }
+            .software:nth-child(odd) {
+                transform: rotate(-2deg);
+            }
+            .software-icon {
+                width: 55px;
+                height: 55px;
+                object-fit: contain;
+            }
+            .contact-layout {
+                display: grid;
+                grid-template-columns: 1.2fr 0.8fr;
+                gap: 8%;
+                align-items: center;
+            }
+            .contact h2 {
+                font-size: clamp(4.5rem, 9vw, 9rem);
+                max-width: 800px;
+            }
+            .contact h2 em {
+                font-weight: 400;
+                color: var(--pink);
+            }
+            .contact-card {
+                background: var(--cream);
+                color: var(--brown);
+                padding: 35px;
+                transform: rotate(3deg);
+                box-shadow: var(--shadow);
+            }
+            .contact-card .script {
+                font-size: 3.5rem;
+                color: var(--red);
+            }
+            .copy-row {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 8px;
+                padding: 16px 0;
+                border-top: 1px solid rgba(59, 31, 23, 0.3);
+                overflow-wrap: anywhere;
+            }
+            .copy-row span {
+                font-size: 0.95rem;
+            }
+            .copy-button {
+                border: 1px solid var(--brown);
+                background: transparent;
+                border-radius: 50%;
+                width: 39px;
+                height: 39px;
+                flex: none;
+                display: grid;
+                place-items: center;
+                color: var(--brown);
+            }
+            .copy-button:hover {
+                background: var(--pink);
+            }
+            .copy-button svg {
+                width: 16px;
+            }
+            .copy-status {
+                font-size: 0.8rem;
+                min-height: 1.4em;
+                margin: 12px 0 0;
+                color: var(--red);
+                font-weight: 700;
+            }
+            .work-intro {
+                text-align: center;
+                padding-bottom: 100px;
+            }
+            .work-intro h2 {
+                font-size: clamp(7rem, 18vw, 20rem);
+                margin: 0.1em 0;
+            }
+            .work-intro p {
+                margin: auto;
+            }
+            .project {
+                padding-top: 110px;
+                padding-bottom: 115px;
+            }
+            .project-head {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 7%;
+                align-items: end;
+                margin-bottom: 45px;
+            }
+            .project h2 {
+                font-size: clamp(3.6rem, 7vw, 7rem);
+                margin: 12px 0;
+            }
+            .project-summary {
+                font-size: 1.12rem;
+                max-width: 470px;
+            }
+            .project-index {
+                display: inline-block;
+                border: 1px solid currentColor;
+                border-radius: 100px;
+                padding: 7px 13px;
+            }
+            .project-gallery {
+                display: grid;
+                grid-template-columns: 1.1fr 0.7fr 0.9fr;
+                gap: 25px;
+                align-items: center;
+                min-height: 480px;
+            }
+            .visual-card {
+                position: relative;
+                background: #fff9f0;
+                padding: 12px 12px 42px;
+                color: var(--brown);
+                box-shadow: var(--shadow);
+                transform: rotate(var(--rotation, -3deg));
+                min-width: 0;
+            }
+            .visual-card:nth-child(2) {
+                --rotation: 5deg;
+            }
+            .visual-card:nth-child(3) {
+                --rotation: -2deg;
+            }
+            .visual-card img {
+                width: 100%;
+                height: 340px;
+                object-fit: cover;
+                background: #e8d4c8;
+            }
+            .visual-card.large img {
+                height: 440px;
+            }
+            .visual-card figcaption {
+                position: absolute;
+                bottom: 12px;
+                left: 15px;
+                font-family: "Great Vibes", cursive;
+                font-size: 1.8rem;
+                line-height: 1;
+            }
+            .phone {
+                border: 8px solid var(--brown);
+                border-radius: 34px;
+                padding: 19px 7px 7px;
+                background: var(--brown);
+                position: relative;
+                box-shadow: var(--shadow);
+                transform: rotate(5deg);
+                max-width: 245px;
+                margin: auto;
+                width: 100%;
+            }
+            /* On dark-brown sections the frame matches the background,
+               so outline it with a thin cream rim, a deep drop shadow
+               and a soft pink glow. */
+            .section-dark .phone {
+                box-shadow:
+                    0 0 0 2px rgba(246, 235, 221, 0.22),
+                    0 22px 45px rgba(0, 0, 0, 0.6),
+                    0 0 40px rgba(232, 168, 181, 0.28);
+            }
+            .phone::before {
+                content: "";
+                position: absolute;
+                width: 65px;
+                height: 11px;
+                top: 5px;
+                left: 50%;
+                transform: translateX(-50%);
+                background: #160c09;
+                border-radius: 20px;
+            }
+            .phone img {
+                width: 100%;
+                height: 365px;
+                object-fit: cover;
+                border-radius: 19px;
+                background: var(--cream);
+            }
+            .phone video {
+                display: block;
+                width: 100%;
+                height: 365px;
+                object-fit: cover;
+                border-radius: 19px;
+                background: var(--cream);
+            }
+            .phone video[hidden] {
+                display: none;
+            }
+            /* A loading video stays invisible, then fades in on its
+               first frame (no blank flash when it starts). */
+            .phone video {
+                transition: opacity 0.4s ease;
+            }
+            .phone video[src]:not(.ready) {
+                opacity: 0;
+            }
+            /* Speaker button, top-right corner of the phone screen. */
+            .sound-btn {
+                position: absolute;
+                top: 27px;
+                right: 15px;
+                z-index: 2;
+                width: 34px;
+                height: 34px;
+                padding: 0;
+                display: grid;
+                place-items: center;
+                border: 1px solid rgba(246, 235, 221, 0.45);
+                border-radius: 50%;
+                background: rgba(59, 31, 23, 0.62);
+                color: var(--cream);
+                backdrop-filter: blur(6px);
+                transition:
+                    background 0.2s,
+                    transform 0.2s;
+            }
+            .sound-btn:hover {
+                background: var(--red);
+                transform: scale(1.08);
+            }
+            .sound-btn svg {
+                width: 17px;
+                height: 17px;
+            }
+            .sound-btn .icon-on,
+            .sound-btn.is-on .icon-off {
+                display: none;
+            }
+            .sound-btn.is-on .icon-on {
+                display: block;
+            }
+            .sound-btn[hidden] {
+                display: none;
+            }
+            @media (max-width: 480px) {
+                .sound-btn {
+                    top: 21px;
+                    right: 10px;
+                    width: 28px;
+                    height: 28px;
+                }
+                .sound-btn svg {
+                    width: 14px;
+                    height: 14px;
+                }
+            }
+            .phone-caption {
+                color: var(--cream);
+                font-size: 0.7rem;
+                text-align: center;
+                margin: 9px 0 2px;
+            }
+            .visual-poster {
+                height: 340px;
+                padding: 25px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                background: var(--pink);
+                color: var(--brown);
+                overflow: hidden;
+            }
+            .visual-poster strong {
+                font-family: "DM Serif Display", serif;
+                font-size: clamp(2rem, 3vw, 4rem);
+                line-height: 0.95;
+            }
+            .visual-poster span {
+                font-size: 0.72rem;
+                text-transform: uppercase;
+                letter-spacing: 0.14em;
+                font-weight: 700;
+            }
+            .visual-poster.has-image {
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                border: 0;
+            }
+            .visual-poster.has-image > * {
+                visibility: hidden;
+            }
+            .project .visual-card {
+                margin: 0;
+            }
+            .project-details {
+                margin-top: 55px;
+                border-top: 1px solid currentColor;
+                max-width: 880px;
+            }
+            .project-details summary {
+                list-style: none;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 20px 0;
+                font-weight: 700;
+                cursor: pointer;
+            }
+            .project-details summary::-webkit-details-marker {
+                display: none;
+            }
+            .project-details summary svg {
+                transition: transform 0.2s;
+            }
+            .project-details[open] summary svg {
+                transform: rotate(45deg);
+            }
+            .detail-body {
+                padding: 0 0 20px;
+            }
+            .detail-body p {
+                margin-bottom: 16px;
+            }
+            .chips {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 8px;
+            }
+            .chip {
+                border: 1px solid currentColor;
+                border-radius: 100px;
+                padding: 7px 12px;
+                font-size: 0.74rem;
+                font-weight: 700;
+            }
+            .project-shaghaf .visual-poster {
+                background: var(--red);
+                color: white;
+            }
+            .project-gb .visual-poster {
+                background: var(--red);
+                color: white;
+            }
+            .project-shutny .visual-poster {
+                background: var(--brown);
+                color: var(--cream);
+            }
+            .ending {
+                text-align: center;
+                min-height: 620px;
+                display: grid;
+                place-items: center;
+            }
+            .thank-you {
+                display: inline-block;
+                background: var(--pink);
+                color: var(--brown);
+                padding: 35px 65px;
+                border-radius: 47% 53% 49% 51% / 54% 44% 56% 46%;
+                box-shadow: 12px 15px 0 var(--red);
+                transform: rotate(-8deg);
+                font-family: "DM Serif Display", serif;
+                font-size: clamp(5rem, 13vw, 13rem);
+                line-height: 1;
+            }
+            .ending .script {
+                font-size: clamp(4rem, 8vw, 8rem);
+                margin: 25px 0;
+                color: var(--pink);
+            }
+            .back-top {
+                display: inline-flex;
+                align-items: center;
+                gap: 9px;
+                text-decoration: none;
+                border-bottom: 1px solid currentColor;
+                padding-bottom: 5px;
+                font-weight: 700;
+                font-size: 0.85rem;
+            }
+            .back-top svg {
+                width: 17px;
+            }
+            .footer {
+                background: var(--brown);
+                color: var(--cream);
+                padding: 20px 5vw;
+                display: flex;
+                justify-content: space-between;
+                font-size: 0.75rem;
+                gap: 20px;
+            }
+            .reveal {
+                opacity: 0;
+                transform: translateY(25px);
+                transition:
+                    opacity 0.7s ease,
+                    transform 0.7s ease;
+            }
+            .reveal.visible {
+                opacity: 1;
+                transform: translateY(0);
+            }
+            /* Empty gallery surfaces for the new project; no imagery is supplied. */
+            .empty-image {
+                width: 100%;
+                height: 340px;
+                background: #e8d4c8;
+                border: 2px dashed rgba(59, 31, 23, 0.35);
+                display: grid;
+                place-items: center;
+                text-align: center;
+                padding: 18px;
+                font-size: 0.72rem;
+                font-weight: 700;
+                letter-spacing: 0.14em;
+                text-transform: uppercase;
+                color: rgba(59, 31, 23, 0.65);
+            }
+            .visual-card.large .empty-image {
+                height: 440px;
+            }
+            .phone .empty-image {
+                height: 365px;
+                border-radius: 19px;
+                background: var(--cream);
+            }
+            .empty-poster {
+                border: 2px dashed rgba(59, 31, 23, 0.35);
+                display: grid;
+                place-items: center;
+                text-align: center;
+            }
+            .empty-poster strong {
+                font-size: clamp(1.3rem, 2vw, 2rem);
+                color: rgba(59, 31, 23, 0.65);
+            }
+            @media (max-width: 1000px) {
+                .timeline {
+                    grid-template-columns: repeat(2, 1fr);
+                }
+                .chapter:last-child {
+                    grid-column: span 2;
+                    min-height: 200px;
+                }
+                .skills-layout {
+                    grid-template-columns: 1fr;
+                }
+                .skills-layout h2 {
+                    margin-bottom: 40px;
+                }
+                .project-gallery {
+                    gap: 14px;
+                }
+                .visual-card img,
+                .empty-image {
+                    height: 260px;
+                }
+                .visual-card.large img,
+                .visual-card.large .empty-image {
+                    height: 350px;
+                }
+                .phone img,
+                .phone video,
+                .phone .empty-image {
+                    height: 300px;
+                }
+            }
+            @media (max-width: 720px) {
+                .topnav {
+                    top: 10px;
+                    width: calc(100% - 24px);
+                    border-radius: 25px;
+                    align-items: flex-start;
+                    flex-wrap: wrap;
+                }
+                .menu-toggle {
+                    display: block;
+                    margin-left: auto;
+                }
+                .navlinks {
+                    display: none;
+                    width: 100%;
+                    flex-direction: column;
+                    align-items: stretch;
+                    padding-top: 12px;
+                }
+                .navlinks.open {
+                    display: flex;
+                }
+                .navlinks a {
+                    padding: 11px 14px;
+                }
+                .navlinks .nav-contact {
+                    text-align: center;
+                }
+                .section {
+                    padding: 85px 6vw;
+                }
+                .hero {
+                    padding-top: 120px;
+                    min-height: 0;
+                }
+                .hero-grid,
+                .about-grid,
+                .contact-layout,
+                .project-head,
+                .education-layout {
+                    grid-template-columns: 1fr;
+                }
+                .hero h1 {
+                    font-size: clamp(5.2rem, 18vw, 8rem);
+                }
+                .hero .script {
+                    font-size: clamp(5rem, 18vw, 8rem);
+                }
+                .hero-art {
+                    min-height: 440px;
+                    margin-top: 10px;
+                }
+                .hero-photo {
+                    height: 390px;
+                    width: 72%;
+                }
+                .hero-sticker {
+                    width: 105px;
+                    height: 105px;
+                    font-size: 0.67rem;
+                }
+                .hero-photo-caption {
+                    bottom: 7%;
+                    font-size: 2rem;
+                }
+                .scroll-cue {
+                    display: none;
+                }
+                .hook {
+                    min-height: 500px;
+                }
+                .about-collage {
+                    min-height: 440px;
+                    order: 2;
+                }
+                .about-collage img {
+                    height: 335px;
+                }
+                .about-copy {
+                    order: 1;
+                }
+                .about-collage .note {
+                    font-size: 1.1rem;
+                }
+                .story-head {
+                    display: block;
+                }
+                .timeline {
+                    margin-top: 40px;
+                }
+                .edu-card {
+                    min-height: 210px;
+                }
+                .contact-card {
+                    transform: rotate(1deg);
+                }
+                .project-head {
+                    gap: 0;
+                }
+                .project-gallery {
+                    grid-template-columns: 1fr 1fr;
+                    gap: 25px 12px;
+                }
+                .project-gallery .large {
+                    grid-column: span 2;
+                    max-width: 75%;
+                    margin: auto;
+                }
+                .project-gallery .large img,
+                .project-gallery .large .empty-image {
+                    height: 310px;
+                }
+                .visual-card img,
+                .empty-image {
+                    height: 210px;
+                }
+                .phone {
+                    max-width: 200px;
+                }
+                .phone img,
+                .phone video,
+                .phone .empty-image {
+                    height: 275px;
+                }
+                .visual-poster {
+                    height: 210px;
+                    padding: 15px;
+                }
+                .visual-poster strong {
+                    font-size: 2rem;
+                }
+                .project {
+                    padding-top: 90px;
+                    padding-bottom: 95px;
+                }
+                .work-intro h2 {
+                    font-size: clamp(5rem, 20vw, 10rem);
+                }
+                .thank-you {
+                    padding: 28px 38px;
+                }
+                .footer {
+                    flex-direction: column;
+                }
+            }
+            @media (max-width: 480px) {
+                .hero h1 {
+                    font-size: 18vw;
+                }
+                .hero-art {
+                    min-height: 365px;
+                }
+                .hero-photo {
+                    height: 315px;
+                }
+                .hero-sticker {
+                    right: -2%;
+                    top: 0;
+                }
+                .timeline {
+                    grid-template-columns: 1fr;
+                }
+                .chapter,
+                .chapter:last-child {
+                    grid-column: auto;
+                    min-height: 220px;
+                }
+                .skills-grid {
+                    grid-template-columns: 1fr;
+                }
+                .skill:last-child {
+                    grid-column: auto;
+                }
+                .software {
+                    flex-basis: 125px;
+                    min-height: 130px;
+                }
+                .project-gallery .large {
+                    max-width: 90%;
+                }
+                .visual-card {
+                    padding: 7px 7px 33px;
+                }
+                .visual-card figcaption {
+                    font-size: 1.35rem;
+                    bottom: 8px;
+                    left: 9px;
+                }
+                .visual-card img,
+                .empty-image {
+                    height: 160px;
+                }
+                .visual-poster {
+                    height: 160px;
+                }
+                .visual-poster strong {
+                    font-size: 1.5rem;
+                }
+                .phone {
+                    border-width: 5px;
+                    border-radius: 22px;
+                    padding: 15px 4px 4px;
+                }
+                .phone img,
+                .phone video,
+                .phone .empty-image {
+                    height: 235px;
+                    border-radius: 13px;
+                }
+                .phone::before {
+                    height: 7px;
+                    width: 45px;
+                }
+                .phone-caption {
+                    font-size: 0.6rem;
+                }
+                .project h2 {
+                    font-size: 3.5rem;
+                }
+            }
+            @media (prefers-reduced-motion: reduce) {
+                html {
+                    scroll-behavior: auto;
+                }
+                *,
+                *::before,
+                *::after {
+                    animation-duration: 0.01ms !important;
+                    transition-duration: 0.01ms !important;
+                }
+                .reveal {
+                    opacity: 1;
+                    transform: none;
+                }
+            }
+
+            /* Polaroid cards hug their image, whatever its size or shape.
+               --ratio (width / height) is read from the image by the script.
+               --h is the tallest the image may get; --pad-x is the card's
+               left + right padding. */
+            .visual-card.fit-img {
+                --h: 340px;
+                --pad-x: 24px;
+                width: min(
+                    100%,
+                    calc(var(--h) * var(--ratio, 0.75) + var(--pad-x))
+                );
+                justify-self: center;
+            }
+            .visual-card.large.fit-img {
+                --h: 440px;
+            }
+            .visual-card.fit-img > img {
+                width: 100%;
+                height: auto;
+                object-fit: contain;
+            }
+            @media (max-width: 1000px) {
+                .visual-card.fit-img {
+                    --h: 260px;
+                }
+                .visual-card.large.fit-img {
+                    --h: 350px;
+                }
+            }
+            @media (max-width: 720px) {
+                .visual-card.fit-img {
+                    --h: 210px;
+                }
+                .project-gallery .large.fit-img {
+                    --h: 310px;
+                }
+                .project-gallery .large.fit-img > img {
+                    height: auto;
+                }
+            }
+            @media (max-width: 480px) {
+                .visual-card.fit-img {
+                    --h: 160px;
+                    --pad-x: 14px;
+                }
+                .project-gallery .large.fit-img {
+                    --h: 310px;
+                }
+            }
+
+            /* Galleries with two big photos (Fathy, shutny_): both photo
+               columns get the same width so the two frames match. */
+            .project-gallery.two-images {
+                grid-template-columns: 1fr 1fr 0.9fr;
+            }
+            @media (max-width: 720px) {
+                /* Phones/tablets: the two photos side by side, poster below. */
+                .project-gallery.two-images .large {
+                    grid-column: auto;
+                    max-width: none;
+                    margin: 0;
+                }
+                .project-gallery.two-images > :nth-child(3) {
+                    grid-column: span 2;
+                    width: 75%;
+                    justify-self: center;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header class="topnav canva-header" id="site-header">
+            <a
+                class="brand canva-link"
+                href="#home"
+                aria-label="Janjona, back to home"
+                >jan<span>jona.</span></a
+            >
+            <button
+                class="menu-toggle canva-button"
+                id="menu-toggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="nav-links"
+            >
+                <i data-lucide="menu"></i>
+            </button>
+            <nav
+                class="navlinks canva-menu"
+                id="nav-links"
+                aria-label="Main navigation"
+            >
+                <a class="canva-link" href="#home">Home</a
+                ><a class="canva-link" href="#about">About</a
+                ><a class="canva-link" href="#story">Story</a
+                ><a class="canva-link" href="#skills">Skills</a
+                ><a class="canva-link" href="#work">Work</a
+                ><a class="nav-contact canva-link" href="#contact">Contact ↗</a>
+            </nav>
+        </header>
+        <main>
+            <section
+                class="section section-dark paper hero canva-section"
+                id="home"
+                aria-labelledby="hero-title"
+            >
+                <div class="wrap hero-grid">
+                    <div class="hero-copy">
+                        <span class="eyebrow canva-tag"
+                            >A portfolio in chapters · Cairo, Egypt</span
+                        >
+                        <h1 id="hero-title">
+                            JANA
+                            <br />
+                            SAFAA
+                        </h1>
+                        <p class="script">Janjona</p>
+                        <p class="hero-sub">
+                            Digital Marketing &amp; Content Creator · Portfolio
+                        </p>
+                        <span class="micro"
+                            >Creative thinker. Professional overthinker. Story
+                            maker.</span
+                        >
+                    </div>
+                    <div class="hero-art" aria-label="Portrait collage of Jana">
+                        <div class="photo-back"></div>
+                        <span class="tape" aria-hidden="true"></span>
+                        <img
+                            id="jana-hero-photo"
+                            class="hero-photo canva-image"
+                            alt="Jana holding a certificate in a photograph from her personal portfolio"
+                            loading="lazy"
+                        />
+                        <span class="hero-photo-caption">meet the maker ♡</span>
+                        <span class="sticker hero-sticker canva-tag"
+                            >the plot <br />twist <br />starts here</span
+                        >
+                        <span class="sparkle one" aria-hidden="true">✳</span
+                        ><span class="sparkle two" aria-hidden="true">✦</span>
+                    </div>
+                </div>
+                <a class="scroll-cue canva-link" href="#hook"
+                    ><i data-lucide="arrow-down-right"></i> Scroll for the
+                    story</a
+                >
+            </section>
+            <section
+                class="section section-pink paper hook canva-section"
+                id="hook"
+                aria-labelledby="hook-title"
+            >
+                <div class="wrap reveal">
+                    <p class="eyebrow">Chapter zero / the unexpected part</p>
+                    <h2 id="hook-title">EVERY CAREER HAS A PLOT TWIST.</h2>
+                    <p class="script">This is mine.</p>
+                </div>
+                <span class="doodle" aria-hidden="true">↘</span>
+            </section>
+            <section
+                class="section section-cream paper canva-section"
+                id="about"
+                aria-labelledby="about-title"
+            >
+                <div class="wrap about-grid">
+                    <div class="about-collage reveal">
+                        <img
+                            id="jana-about-photo"
+                            class="canva-image"
+                            alt="Jana photographed holding her certificate"
+                            loading="lazy"
+                        />
+                        <div class="note canva-card">
+                            Hi, I'm Jana — but most people call me Janjona. ✳
+                        </div>
+                    </div>
+                    <div class="about-copy reveal">
+                        <span class="eyebrow"
+                            >01 / the person behind the posts</span
+                        >
+                        <h2 id="about-title">
+                            ABOUT
+                            <br />
+                            ME<span style="color: var(--red)">.</span>
+                        </h2>
+                        <p>
+                            I’m Jana, and my friends call me Janjona. Computer
+                            Science graduate from the Arab Academy for Science,
+                            Technology &amp; Maritime Transport (AASTMT), with a
+                            passion for photography, creativity, reel making and
+                            digital marketing.
+                        </p>
+                        <p class="script">A creative soul, always curious.</p>
+                    </div>
+                </div>
+            </section>
+            <section
+                class="section section-dark paper canva-section"
+                id="story"
+                aria-labelledby="story-title"
+            >
+                <div class="wrap">
+                    <div class="story-head reveal">
+                        <div>
+                            <span class="eyebrow"
+                                >02 / a career in five frames</span
+                            >
+                            <h2 id="story-title">MY STORY</h2>
+                        </div>
+                        <p>
+                            Not the straight line I expected. Maybe that’s what
+                            makes it interesting.
+                        </p>
+                    </div>
+                    <div class="timeline canva-list">
+                        <article class="chapter canva-card reveal">
+                            <span class="chapter-num">01</span>
+                            <h3>The Dream</h3>
+                            <p>
+                                I dreamed of Applied Arts, drawing was my
+                                creative space.
+                            </p>
+                        </article>
+                        <article class="chapter canva-card reveal">
+                            <span class="chapter-num">02</span>
+                            <h3>The Degree</h3>
+                            <p>
+                                Family decisions led me to Computer Science at
+                                AASTMT and I graduated.
+                            </p>
+                        </article>
+                        <article class="chapter canva-card reveal">
+                            <span class="chapter-num">03</span>
+                            <h3>The Twist</h3>
+                            <p>
+                                What if the career I love isn’t the one I
+                                studied?
+                            </p>
+                        </article>
+                        <article class="chapter canva-card reveal">
+                            <span class="chapter-num">04</span>
+                            <h3>The Discovery</h3>
+                            <p>
+                                I found Adham Hossam’s Digital Marketing
+                                Diploma.
+                            </p>
+                        </article>
+                        <article class="chapter canva-card reveal">
+                            <span class="chapter-num">05</span>
+                            <h3>Now</h3>
+                            <p>
+                                Turning photos, reels and ideas into content
+                                people stop scrolling for.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section
+                class="section section-cream paper canva-section"
+                id="education"
+                aria-labelledby="education-title"
+            >
+                <div class="wrap">
+                    <span class="eyebrow"
+                        >03 / two different toolkits, one creative path</span
+                    >
+                    <h2 id="education-title">EDUCATION</h2>
+                    <div class="education-layout">
+                        <article class="edu-card canva-card reveal">
+                            <span class="eyebrow"
+                                >01 / the foundation
+                                <i
+                                    data-lucide="graduation-cap"
+                                    aria-hidden="true"
+                                ></i
+                            ></span>
+                            <h3>
+                                Bachelor’s Degree in Computer Science · AASTMT
+                            </h3>
+                        </article>
+                        <article class="edu-card canva-card reveal">
+                            <span class="eyebrow"
+                                >02 / the new chapter
+                                <i data-lucide="sparkles" aria-hidden="true"></i
+                            ></span>
+                            <h3>Digital Marketing Diploma · Adham Hossam</h3>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section
+                class="section section-dark paper canva-section"
+                id="skills"
+                aria-labelledby="skills-title"
+            >
+                <div class="wrap skills-layout">
+                    <div class="reveal">
+                        <span class="eyebrow"
+                            >04 / things I bring to the table</span
+                        >
+                        <h2 id="skills-title">
+                            CORE
+                            <br />
+                            SKILLS
+                        </h2>
+                        <p
+                            class="script"
+                            style="color: var(--pink); font-size: 4rem"
+                        >
+                            made with curiosity
+                        </p>
+                    </div>
+                    <div class="skills-grid canva-list">
+                        <div class="skill reveal">
+                            <span class="skill-icon"
+                                ><i data-lucide="lightbulb"></i></span
+                            >Content creation
+                        </div>
+                        <div class="skill reveal">
+                            <span class="skill-icon"
+                                ><i data-lucide="clapperboard"></i></span
+                            >Reel making
+                        </div>
+                        <div class="skill reveal">
+                            <span class="skill-icon"
+                                ><i data-lucide="pen-tool"></i></span
+                            >Designing
+                        </div>
+                        <div class="skill reveal">
+                            <span class="skill-icon"
+                                ><i data-lucide="camera"></i></span
+                            >Photographing
+                        </div>
+                        <div class="skill reveal">
+                            <span class="skill-icon"
+                                ><i data-lucide="smartphone"></i></span
+                            >UGC content creation
+                        </div>
+                        <div class="skill reveal">
+                            <span class="skill-icon"
+                                ><i data-lucide="messages-square"></i></span
+                            >Communication skills
+                        </div>
+                        <div class="skill reveal">
+                            <span class="skill-icon"
+                                ><i data-lucide="users"></i></span
+                            >Working independently and in a team
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section
+                class="section section-pink paper canva-section"
+                id="softwares"
+                aria-labelledby="software-title"
+            >
+                <div class="wrap">
+                    <span class="eyebrow">05 / the creative toolbox</span>
+                    <h2 id="software-title">SOFTWARES</h2>
+                    <div class="software-row canva-list">
+                        <div class="software canva-card reveal">
+                            <img
+                                class="software-icon"
+                                id="software-canva-icon"
+                                alt=""
+                                aria-hidden="true"
+                            />Canva
+                        </div>
+                        <div class="software canva-card reveal">
+                            <img
+                                class="software-icon"
+                                id="software-capcut-icon"
+                                alt=""
+                                aria-hidden="true"
+                            />CapCut
+                        </div>
+                        <div class="software canva-card reveal">
+                            <img
+                                class="software-icon"
+                                id="software-claude-icon"
+                                alt=""
+                                aria-hidden="true"
+                            />Claude
+                        </div>
+                        <div class="software canva-card reveal">
+                            <img
+                                class="software-icon"
+                                id="software-chatgpt-icon"
+                                alt=""
+                                aria-hidden="true"
+                            />ChatGPT
+                        </div>
+                        <div class="software canva-card reveal">
+                            <img
+                                class="software-icon"
+                                id="software-figma-icon"
+                                alt=""
+                                aria-hidden="true"
+                            />Figma
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section
+                class="section section-red paper contact canva-section"
+                id="contact"
+                aria-labelledby="contact-title"
+            >
+                <div class="wrap contact-layout">
+                    <div class="reveal">
+                        <span class="eyebrow"
+                            >06 / the good part starts here</span
+                        >
+                        <h2 id="contact-title">
+                            Let’s make something people <em>remember.</em>
+                        </h2>
+                        <p>Have an idea worth telling? I’d love to hear it.</p>
+                    </div>
+                    <div class="contact-card canva-card reveal">
+                        <p class="script">say hello!</p>
+                        <div class="copy-row">
+                            <span
+                                ><strong>Email:</strong>
+                                janaasafaa9@gmail.com</span
+                            ><button
+                                class="copy-button canva-button"
+                                type="button"
+                                data-copy="janaasafaa9@gmail.com"
+                                aria-label="Copy email address"
+                            >
+                                <i data-lucide="copy"></i>
+                            </button>
+                        </div>
+                        <div class="copy-row">
+                            <span><strong>Phone:</strong> +20 1028308632</span
+                            ><button
+                                class="copy-button canva-button"
+                                type="button"
+                                data-copy="+20 1028308632"
+                                aria-label="Copy phone number"
+                            >
+                                <i data-lucide="copy"></i>
+                            </button>
+                        </div>
+                        <p
+                            class="copy-status"
+                            id="copy-status"
+                            role="status"
+                            aria-live="polite"
+                        ></p>
+                    </div>
+                </div>
+            </section>
+            <section
+                class="section section-cream paper work-intro canva-section"
+                id="work"
+                aria-labelledby="work-title"
+            >
+                <div class="wrap reveal">
+                    <span class="eyebrow">07 / ideas out in the world</span>
+                    <h2 id="work-title">MY WORK</h2>
+                    <p>
+                        From the first “what if?” to the final frame. A little
+                        strategy, a lot of storytelling.
+                    </p>
+                    <span
+                        style="font-size: 3rem; color: var(--red)"
+                        aria-hidden="true"
+                        >✳ ↘ ✦</span
+                    >
+                </div>
+            </section>
+            <article
+                class="section section-cream paper project canva-section"
+                id="project-fathy"
+                aria-labelledby="fathy-title"
+            >
+                <div class="wrap">
+                    <div class="project-head reveal">
+                        <div>
+                            <span class="project-index eyebrow"
+                                >Project 01 / research</span
+                            >
+                            <h2 id="fathy-title">Fathy Ibrahim</h2>
+                        </div>
+                        <p class="project-summary">
+                            A deep dive into heritage jewelry, the competition,
+                            and the details that make a brand distinct.
+                        </p>
+                    </div>
+                    <div class="project-gallery two-images">
+                        <figure class="visual-card large canva-card reveal">
+                            <img
+                                id="fathy-project-image"
+                                class="canva-image"
+                                alt="Gold floral visual from Jana's Jewelry Competitor Analysis document"
+                                loading="lazy"
+                            />
+                            <figcaption>every piece tells a story</figcaption>
+                        </figure>
+                        <figure class="visual-card large canva-card reveal">
+                            <img
+                                id="fathy-second-image"
+                                class="canva-image"
+                                alt="Jewelry visual from Jana's Fathy Ibrahim competitor research"
+                                loading="lazy"
+                            />
+                            <figcaption>the finer details</figcaption>
+                        </figure>
+                        <figure class="visual-card canva-card reveal">
+                            <div
+                                class="visual-poster"
+                                id="fathy-poster"
+                                style="background: #dec9a6"
+                            >
+                                <span>What I did / 01</span
+                                ><strong
+                                    >THE 7Ps. <br />SWOT. <br />THE BIGGER
+                                    PICTURE.</strong
+                                ><span>Market &amp; brand research</span>
+                            </div>
+                            <figcaption>look a little closer</figcaption>
+                        </figure>
+                    </div>
+                    <details class="project-details canva-panel">
+                        <summary>
+                            Open the research notes
+                            <i data-lucide="plus" aria-hidden="true"></i>
+                        </summary>
+                        <div class="detail-body">
+                            <p>
+                                Compared Fathy Ibrahim with Silver Town and
+                                Artsy Silver through the 7Ps, SWOT, social
+                                presence, positioning, and a comprehensive
+                                competitor matrix.
+                            </p>
+                            <div class="chips">
+                                <span class="chip canva-tag">7Ps</span
+                                ><span class="chip canva-tag">SWOT</span
+                                ><span class="chip canva-tag"
+                                    >Competitor matrix</span
+                                ><span class="chip canva-tag"
+                                    >Visual identity</span
+                                >
+                            </div>
+                        </div>
+                    </details>
+                </div>
+            </article>
+            <article
+                class="section section-pink paper project canva-section"
+                id="project-beanos"
+                aria-labelledby="beanos-title"
+            >
+                <div class="wrap">
+                    <div class="project-head reveal">
+                        <div>
+                            <span class="project-index eyebrow"
+                                >Project 02 / strategy &amp; content</span
+                            >
+                            <h2 id="beanos-title">
+                                Beano’s Coffee
+                                <br />
+                                &amp; Englisher
+                            </h2>
+                        </div>
+                        <p class="project-summary">
+                            Buyer personas meet scroll-stopping ideas:
+                            awareness, engagement, and sales content for two
+                            very different audiences.
+                        </p>
+                    </div>
+                    <div class="project-gallery">
+                        <figure class="visual-card large canva-card reveal">
+                            <img
+                                id="beanos-project-image"
+                                class="canva-image"
+                                alt="Red coffee cup visual from Jana's Beano's and Englisher content presentation"
+                                loading="lazy"
+                            />
+                            <figcaption>the coffee chapter</figcaption>
+                        </figure>
+                        <div class="phone reveal">
+                            <video
+                                class="phone-video"
+                                id="beanos-phone-video"
+                                aria-label="Beano's & Englisher reel"
+                                muted
+                                loop
+                                playsinline
+                                preload="metadata"
+                                hidden
+                            ></video>
+                            <p class="phone-caption">
+                                ENGLISHER / CONTENT IDEA
+                            </p>
+                        </div>
+                        <figure class="visual-card canva-card reveal">
+                            <div class="visual-poster" id="beanos-poster">
+                                <span>What I did / 02</span
+                                ><strong>PERSONA → IDEA → POST</strong
+                                ><span>Awareness · Engagement · Sales</span>
+                            </div>
+                            <figcaption>think, then create</figcaption>
+                        </figure>
+                    </div>
+                    <details class="project-details canva-panel">
+                        <summary>
+                            Open the creative notes
+                            <i data-lucide="plus" aria-hidden="true"></i>
+                        </summary>
+                        <div class="detail-body">
+                            <p>
+                                Developed Beano’s Coffee buyer personas and
+                                content across awareness, engagement, and sales;
+                                explored Englisher’s career-focused learners and
+                                course content. Extended the thinking into real
+                                estate, medical, and furniture industry ideas.
+                            </p>
+                            <div class="chips">
+                                <span class="chip canva-tag"
+                                    >Buyer personas</span
+                                ><span class="chip canva-tag"
+                                    >Content concepts</span
+                                ><span class="chip canva-tag">Real estate</span
+                                ><span class="chip canva-tag">Medical</span
+                                ><span class="chip canva-tag">Furniture</span>
+                            </div>
+                        </div>
+                    </details>
+                </div>
+            </article>
+            <article
+                class="section section-dark paper project canva-section"
+                id="project-khamr"
+                aria-labelledby="khamr-title"
+            >
+                <div class="wrap">
+                    <div class="project-head reveal">
+                        <div>
+                            <span class="project-index eyebrow"
+                                >Project 03 / reels &amp; shooting plans</span
+                            >
+                            <h2 id="khamr-title">
+                                Khamr El Saleheen
+                                <br />
+                                <em style="font-size: 0.55em"
+                                    >· Heliopolis Coffee Shop</em
+                                >
+                            </h2>
+                        </div>
+                        <p class="project-summary">
+                            A cozy coffee story told two ways: an
+                            atmosphere-first styling reel and a scripted PAS
+                            reel.
+                        </p>
+                    </div>
+                    <div class="project-gallery">
+                        <figure class="visual-card large canva-card reveal">
+                            <img
+                                id="khamr-project-image"
+                                class="canva-image"
+                                alt="Coffee shop exterior from Jana's Khamr El Saleheen reel planning document"
+                                loading="lazy"
+                            />
+                            <figcaption>enjoying the little things</figcaption>
+                        </figure>
+                        <div class="phone reveal">
+                            <video
+                                class="phone-video"
+                                id="khamr-phone-video"
+                                aria-label="Khamr El Saleheen reel"
+                                muted
+                                loop
+                                playsinline
+                                preload="metadata"
+                                hidden
+                            ></video>
+                            <p class="phone-caption">STYLING REEL / FRAME 01</p>
+                        </div>
+                        <figure class="visual-card canva-card reveal">
+                            <div
+                                class="visual-poster"
+                                id="khamr-poster"
+                                style="background: #cfb198"
+                            >
+                                <span>What I did / 03</span
+                                ><strong
+                                    >HOOK. <br />MOOD. <br />FIRST SIP.</strong
+                                ><span>Styling + PAS script</span>
+                            </div>
+                            <figcaption>coffee, with a plot</figcaption>
+                        </figure>
+                    </div>
+                    <details class="project-details canva-panel">
+                        <summary>
+                            Open the creative notes
+                            <i data-lucide="plus" aria-hidden="true"></i>
+                        </summary>
+                        <div class="detail-body">
+                            <p>
+                                Planned a styling reel around warm interiors,
+                                coffee preparation, and a cozy evening reset.
+                                Wrote a second, scripted reel using
+                                Problem–Agitate–Solution, with voice-over and
+                                shot-by-shot shooting plans.
+                            </p>
+                            <div class="chips">
+                                <span class="chip canva-tag">Styling reel</span
+                                ><span class="chip canva-tag">PAS script</span
+                                ><span class="chip canva-tag">Shot list</span
+                                ><span class="chip canva-tag">Voice-over</span>
+                            </div>
+                        </div>
+                    </details>
+                </div>
+            </article>
+            <article
+                class="section section-red paper project project-shaghaf canva-section"
+                id="project-shaghaf"
+                aria-labelledby="shaghaf-title"
+            >
+                <div class="wrap">
+                    <div class="project-head reveal">
+                        <div>
+                            <span class="project-index eyebrow"
+                                >Project 04 / campaign</span
+                            >
+                            <h2 id="shaghaf-title">Shaghaf</h2>
+                        </div>
+                        <p class="project-summary">
+                            “Lost Your Spark? Find Your Shaghaf” — a
+                            nostalgic-meets-energetic campaign for a place to
+                            rediscover your flow.
+                        </p>
+                    </div>
+                    <div class="project-gallery">
+                        <figure class="visual-card large canva-card reveal">
+                            <img
+                                id="shaghaf-project-image"
+                                class="canva-image"
+                                alt="Wall of colorful retro televisions from Jana's Shaghaf campaign document"
+                                loading="lazy"
+                            />
+                            <figcaption>old soul, new vibe</figcaption>
+                        </figure>
+                        <div class="phone reveal">
+                            <video
+                                class="phone-video"
+                                id="shaghaf-phone-video"
+                                aria-label="Shaghaf reel"
+                                muted
+                                loop
+                                playsinline
+                                preload="metadata"
+                                hidden
+                            ></video>
+                            <p class="phone-caption">UGC REEL / KORBA TOUR</p>
+                        </div>
+                        <figure class="visual-card canva-card reveal">
+                            <div class="visual-poster" id="shaghaf-poster">
+                                <span>What I did / 04</span
+                                ><strong
+                                    >LOST YOUR SPARK? <br />FIND YOUR
+                                    SHAGHAF.</strong
+                                ><span>شغف · Campaign line</span>
+                            </div>
+                            <figcaption>a little spark ✦</figcaption>
+                        </figure>
+                    </div>
+                    <details class="project-details canva-panel">
+                        <summary>
+                            Open the campaign notes
+                            <i data-lucide="plus" aria-hidden="true"></i>
+                        </summary>
+                        <div class="detail-body">
+                            <p>
+                                Built the “Lost Your Spark? Find Your Shaghaf”
+                                campaign with designs, carousels, an UGC tour
+                                reel, and a styling reel. The concept connects
+                                Shaghaf’s “Old Soul, New Vibe” atmosphere with
+                                its study and creative spaces.
+                            </p>
+                            <div class="chips">
+                                <span class="chip canva-tag"
+                                    >Campaign direction</span
+                                ><span class="chip canva-tag">Carousels</span
+                                ><span class="chip canva-tag">UGC reel</span
+                                ><span class="chip canva-tag"
+                                    >Styling reel</span
+                                >
+                            </div>
+                        </div>
+                    </details>
+                </div>
+            </article>
+            <article
+                class="section section-pink paper project project-gb canva-section"
+                id="project-gb"
+                aria-labelledby="gb-title"
+            >
+                <div class="wrap">
+                    <div class="project-head reveal">
+                        <div>
+                            <span class="project-index eyebrow"
+                                >Project 05 / food content</span
+                            >
+                            <h2 id="gb-title">GB Burger</h2>
+                        </div>
+                        <p class="project-summary">
+                            “Better Bite – لقمة أحسن… كل مرة” — bold,
+                            appetite-first content with a plan behind every
+                            post.
+                        </p>
+                    </div>
+                    <div class="project-gallery">
+                        <figure class="visual-card large canva-card reveal">
+                            <img
+                                id="gb-project-image"
+                                class="canva-image"
+                                alt="Red visual from Jana's GB Burger Instagram post designs"
+                                loading="lazy"
+                            />
+                            <figcaption>better bite, every time</figcaption>
+                        </figure>
+                        <div class="phone reveal">
+                            <div
+                                class="visual-poster"
+                                id="gb-phone-poster"
+                                style="height: 350px"
+                            >
+                                <span>GB Burger / Social</span
+                                ><strong>برجر؟ <br />ولا <br />فيلي؟</strong
+                                ><span>Better Bite · لقمة أحسن</span>
+                            </div>
+                            <video
+                                class="phone-video"
+                                id="gb-phone-video"
+                                aria-label="GB Burger reel"
+                                muted
+                                loop
+                                playsinline
+                                preload="metadata"
+                                hidden
+                            ></video>
+                            <p class="phone-caption">SOCIAL POST / CONCEPT</p>
+                        </div>
+                        <figure class="visual-card canva-card reveal">
+                            <img
+                                id="gb-secondary-image"
+                                class="canva-image"
+                                alt="Red paint-splatter graphic from GB Burger Instagram designs"
+                                loading="lazy"
+                            />
+                            <figcaption>make it pop</figcaption>
+                        </figure>
+                    </div>
+                    <details class="project-details canva-panel">
+                        <summary>
+                            Open the content notes
+                            <i data-lucide="plus" aria-hidden="true"></i>
+                        </summary>
+                        <div class="detail-body">
+                            <p>
+                                Developed the “Better Bite – لقمة أحسن… كل مرة”
+                                direction through content strategy, a 12-post
+                                calendar, reel scripts, voice-over, and
+                                captions.
+                            </p>
+                            <div class="chips">
+                                <span class="chip canva-tag"
+                                    >Content strategy</span
+                                ><span class="chip canva-tag"
+                                    >12-post calendar</span
+                                ><span class="chip canva-tag">Scripts</span
+                                ><span class="chip canva-tag"
+                                    >VO &amp; captions</span
+                                >
+                            </div>
+                        </div>
+                    </details>
+                </div>
+            </article>
+            <article
+                class="section section-dark paper project project-shutny canva-section"
+                id="project-shutny"
+                aria-labelledby="shutny-title"
+            >
+                <div class="wrap">
+                    <div class="project-head reveal">
+                        <div>
+                            <span class="project-index eyebrow"
+                                >Project 06 / social design</span
+                            >
+                            <h2 id="shutny-title">shutny_</h2>
+                        </div>
+                        <p class="project-summary">
+                            Six Khaleeji abaya posts for the Gulf — elegant
+                            styling, conversational prompts, and a distinct
+                            regional voice.
+                        </p>
+                    </div>
+                    <div class="project-gallery two-images">
+                        <figure class="visual-card large canva-card reveal">
+                            <img
+                                id="shutny-project-image"
+                                class="canva-image"
+                                alt="Person wearing a brown abaya from Jana's shutny_ Instagram designs"
+                                loading="lazy"
+                            />
+                            <figcaption>from morning to evening</figcaption>
+                        </figure>
+                        <figure class="visual-card large canva-card reveal">
+                            <img
+                                id="shutny-second-image"
+                                class="canva-image"
+                                alt="Abaya visual from Jana's shutny_ Instagram designs"
+                                loading="lazy"
+                            />
+                            <figcaption>every fold matters</figcaption>
+                        </figure>
+                        <figure class="visual-card canva-card reveal">
+                            <div class="visual-poster" id="shutny-poster">
+                                <span>What I did / 06</span
+                                ><strong>أسود <br />ولا بيج؟</strong
+                                ><span>Six posts · Gulf audience</span>
+                            </div>
+                            <figcaption>style has a voice</figcaption>
+                        </figure>
+                    </div>
+                    <details class="project-details canva-panel">
+                        <summary>
+                            Open the content notes
+                            <i data-lucide="plus" aria-hidden="true"></i>
+                        </summary>
+                        <div class="detail-body">
+                            <p>
+                                Created six Khaleeji abaya post concepts for a
+                                Gulf audience, including styling-led visuals,
+                                abaya cut education, interactive “black or
+                                beige?” prompts, a collection announcement, and
+                                customer-focused content.
+                            </p>
+                            <div class="chips">
+                                <span class="chip canva-tag"
+                                    >Six social posts</span
+                                ><span class="chip canva-tag"
+                                    >Khaleeji copy</span
+                                ><span class="chip canva-tag"
+                                    >Fashion content</span
+                                ><span class="chip canva-tag"
+                                    >Engagement prompts</span
+                                >
+                            </div>
+                        </div>
+                    </details>
+                </div>
+            </article>
+            <section
+                class="section section-cream paper ending canva-section"
+                id="ending"
+                aria-labelledby="ending-title"
+            >
+                <div class="wrap reveal">
+                    <span class="eyebrow">That’s this chapter, anyway.</span>
+                    <h2 class="thank-you" id="ending-title">
+                        THANK
+                        <br />
+                        YOU
+                    </h2>
+                    <p class="script">to be continued...</p>
+                    <a class="back-top canva-link" href="#home"
+                        ><i data-lucide="arrow-up"></i> Back to the beginning</a
+                    >
+                </div>
+            </section>
+        </main>
+        <footer class="footer canva-footer">
+            <span>© Jana Mohamed Safaa · Janjona</span
+            ><span>Made of ideas, curiosity &amp; a little plot twist. ✦</span>
+        </footer>
+        <script>
+            /* =========================================================
+               IMAGE PATHS: edit a path here to change an image.
+               ========================================================= */
+            const heroPhoto = "assets/jana_1.jpeg"; // also used, faded, as the hero background
+            const aboutPhoto = "assets/jana_2.jpeg";
+
+            const fathyMainImage = "assets/jewelery_1.jpeg";
+            const fathySecondImage = "assets/jewelery_2.jpeg"; // middle frame (no phone for Fathy)
+
+            const beanosMainImage = "assets/beanos_1.jpeg";
+
+            const khamrMainImage = "assets/khamr_3.jpg";
+
+            const shaghafMainImage = "assets/shaghaf_1.jpeg";
+
+            const gbMainImage = "assets/gb_1.png";
+            const gbSecondImage = "assets/gb_2.png";
+
+            /* Software section icons */
+            const canvaIcon = "assets/canva.png";
+            const capcutIcon = "assets/capcut.png";
+            const claudeIcon = "assets/claude.png";
+            const chatgptIcon = "assets/chatgpt.png";
+            const figmaIcon = "assets/figma.png";
+
+            const shutnyMainImage = "assets/shutny_1.png";
+            const shutnySecondImage = "assets/shuyny_2.png"; // middle frame (no phone for shutny_)
+
+            /* =========================================================
+               IMAGE LINKS: where each image goes when it is clicked.
+               Links open in a new tab.
+               Leave "" for an image that should not be clickable.
+               ========================================================= */
+            const heroPhotoLink = "";
+            const aboutPhotoLink = "";
+
+            const fathyMainImageLink =
+                "https://www.canva.com/d/WX1aOv3PsHK3cGH";
+            const fathySecondImageLink =
+                "https://www.canva.com/d/WX1aOv3PsHK3cGH";
+
+            const beanosMainImageLink =
+                "https://www.canva.com/d/s4HrFiJpeUq6Vq9";
+
+            const khamrMainImageLink =
+                "https://www.canva.com/d/pOslyfhYuVeXOW6";
+
+            const shaghafMainImageLink =
+                "https://www.canva.com/d/TLmTkw3Q2-ceUMq";
+
+            const gbMainImageLink = "https://www.canva.com/d/0tm5lZ3N4hfrbhF";
+            const gbSecondImageLink = "https://www.canva.com/d/0tm5lZ3N4hfrbhF";
+
+            const shutnyMainImageLink =
+                "https://www.canva.com/d/3tf_iUJTGyHL4sz";
+            const shutnySecondImageLink =
+                "https://www.canva.com/d/3tf_iUJTGyHL4sz";
+
+            /* =========================================================
+               POSTER IMAGES: the coloured text cards (class="visual-poster").
+               Leave "" to keep the text poster as it is.
+               Add an image path to show that image instead of the text,
+               e.g. "assets/khamr-poster.png".
+               Clicking a poster opens the same link as that project's
+               main image (the ...MainImageLink above).
+               ========================================================= */
+            const fathyPoster = ""; // "THE 7Ps. SWOT." card
+            const beanosPoster = ""; // "PERSONA → IDEA → POST" card
+            const khamrPoster = ""; // "HOOK. MOOD. FIRST SIP." card
+            const shaghafPoster = ""; // "LOST YOUR SPARK?" card
+            const gbPhonePoster = ""; // poster inside the GB phone
+            const shutnyPoster = ""; // "أسود ولا بيج؟" card
+
+            /* =========================================================
+               PHONE VIDEO PATHS: one per phone frame
+               (Fathy and shutny_ have no phone; they use fathySecondImage
+               and shutnySecondImage instead).
+               Leave "" to show the phone's poster (GB) or an empty
+               screen (the other phones).
+               Add a video file path to play it inside the phone instead
+               (autoplay, muted, loop), e.g. "assets/khamr-reel.mp4".
+               Must be a direct video file (.mp4 / .webm), not an
+               Instagram or YouTube page link. If the video can't load,
+               the phone goes back to its poster / empty screen.
+               ========================================================= */
+            const beanosPhoneVideo = "assets/beanos_2.mp4";
+            const khamrPhoneVideo = "assets/kamr_1.mp4";
+            const shaghafPhoneVideo = "assets/shaghaf_3.mp4";
+            const gbPhoneVideo = "assets/gb_3.mp4";
+
+            /* Connect the variables above to the page (no need to edit). */
+            const imagePaths = {
+                "jana-hero-photo": heroPhoto,
+                "jana-about-photo": aboutPhoto,
+                "fathy-project-image": fathyMainImage,
+                "fathy-second-image": fathySecondImage,
+                "beanos-project-image": beanosMainImage,
+                "khamr-project-image": khamrMainImage,
+                "shaghaf-project-image": shaghafMainImage,
+                "gb-project-image": gbMainImage,
+                "gb-secondary-image": gbSecondImage,
+                "shutny-project-image": shutnyMainImage,
+                "shutny-second-image": shutnySecondImage,
+                "software-canva-icon": canvaIcon,
+                "software-capcut-icon": capcutIcon,
+                "software-claude-icon": claudeIcon,
+                "software-chatgpt-icon": chatgptIcon,
+                "software-figma-icon": figmaIcon,
+            };
+            for (const [id, path] of Object.entries(imagePaths)) {
+                const img = document.getElementById(id);
+                if (img) img.src = path;
+            }
+            /* Hero background = faded copy of the hero photo. */
+            document
+                .getElementById("home")
+                .style.setProperty("--hero-bg", `url("${heroPhoto}")`);
+            /* Make each polaroid card take the shape of its image. */
+            document.querySelectorAll(".visual-card > img").forEach((img) => {
+                const card = img.parentElement;
+                card.classList.add("fit-img");
+                const setRatio = () => {
+                    if (img.naturalWidth && img.naturalHeight)
+                        card.style.setProperty(
+                            "--ratio",
+                            img.naturalWidth / img.naturalHeight,
+                        );
+                };
+                if (img.complete) setRatio();
+                img.addEventListener("load", setRatio);
+            });
+            const imageLinks = {
+                "jana-hero-photo": heroPhotoLink,
+                "jana-about-photo": aboutPhotoLink,
+                "fathy-project-image": fathyMainImageLink,
+                "fathy-second-image": fathySecondImageLink,
+                "beanos-project-image": beanosMainImageLink,
+                "khamr-project-image": khamrMainImageLink,
+                "shaghaf-project-image": shaghafMainImageLink,
+                "gb-project-image": gbMainImageLink,
+                "gb-secondary-image": gbSecondImageLink,
+                "shutny-project-image": shutnyMainImageLink,
+                "shutny-second-image": shutnySecondImageLink,
+            };
+            function makeClickable(el, link) {
+                if (!el || !link) return;
+                const openLink = () =>
+                    window.open(link, "_blank", "noopener,noreferrer");
+                el.style.cursor = "pointer";
+                el.setAttribute("role", "link");
+                el.setAttribute("tabindex", "0");
+                el.title = "Open link";
+                el.addEventListener("click", openLink);
+                el.addEventListener("keydown", (e) => {
+                    if (e.key === "Enter") openLink();
+                });
+            }
+            for (const [id, link] of Object.entries(imageLinks)) {
+                makeClickable(document.getElementById(id), link);
+            }
+            const posters = {
+                "fathy-poster": [fathyPoster, fathyMainImageLink],
+                "beanos-poster": [beanosPoster, beanosMainImageLink],
+                "khamr-poster": [khamrPoster, khamrMainImageLink],
+                "shaghaf-poster": [shaghafPoster, shaghafMainImageLink],
+                "gb-phone-poster": [gbPhonePoster, gbMainImageLink],
+                "shutny-poster": [shutnyPoster, shutnyMainImageLink],
+            };
+            for (const [id, [path, link]] of Object.entries(posters)) {
+                const poster = document.getElementById(id);
+                if (!poster) continue;
+                if (path) {
+                    poster.style.backgroundImage = `url("${path}")`;
+                    poster.classList.add("has-image");
+                }
+                makeClickable(poster, link);
+            }
+            const videoPaths = {
+                "beanos-phone-video": beanosPhoneVideo,
+                "khamr-phone-video": khamrPhoneVideo,
+                "shaghaf-phone-video": shaghafPhoneVideo,
+                "gb-phone-video": gbPhoneVideo,
+            };
+            const phoneVideos = []; // { video, path, section, time, failed }
+            for (const [id, path] of Object.entries(videoPaths)) {
+                const video = document.getElementById(id);
+                if (!video) continue;
+                const others = [...video.parentElement.children].filter(
+                    (el) =>
+                        el !== video && !el.classList.contains("phone-caption"),
+                );
+                /* No poster in this phone: keep the (empty) screen visible. */
+                if (!path) {
+                    if (others.length === 0) video.hidden = false;
+                    continue;
+                }
+                const item = {
+                    video,
+                    path,
+                    section: video.closest(".project") || video.parentElement,
+                    time: 0,
+                    failed: false,
+                };
+                video.preload = "none";
+                video.addEventListener("loadeddata", () =>
+                    video.classList.add("ready"),
+                );
+                video.addEventListener("error", () => {
+                    if (!video.getAttribute("src")) return; // unloaded on purpose
+                    console.warn("Phone video could not load:", path);
+                    item.failed = true;
+                    if (item.button) item.button.hidden = true;
+                    if (others.length === 0) return;
+                    video.hidden = true;
+                    others.forEach((el) => (el.style.display = ""));
+                });
+                video.hidden = false;
+                others.forEach((el) => (el.style.display = "none"));
+                phoneVideos.push(item);
+            }
+
+            /* =========================================================
+               VIDEO PLAYBACK BY SCROLL
+               - Only ONE video plays: the one in the section that is
+                 in the middle of the screen. All others are paused.
+               - RAM: only videos within one screen of the visible area
+                 stay loaded (buffered and ready, so switching is
+                 instant). Videos further away are unloaded to free
+                 memory and remember where they stopped.
+               - Everything pauses when the browser tab is hidden.
+               - Sound: browsers block sound until the visitor clicks,
+                 taps or presses a key on the page (scrolling doesn't
+                 count). Until then the video plays muted; the sound
+                 turns on at the first click/tap.
+               - Speaker button on each phone: turns the sound on/off
+                 for all videos (the choice is kept while scrolling).
+               ========================================================= */
+            const playVideosWithSound = true; // starting choice; false = start muted
+            let soundOn = playVideosWithSound;
+            let soundUnlocked = false;
+            let activeVideo = null;
+
+            function playWithSound(v) {
+                v.muted = !(soundOn && soundUnlocked);
+                v.play().catch((err) => {
+                    /* Only when the browser refused the SOUND, and this is
+                       still the video that should play: play muted instead.
+                       (A pause() from scrolling away is ignored.) */
+                    if (
+                        err.name !== "NotAllowedError" ||
+                        v !== activeVideo ||
+                        v.muted
+                    )
+                        return;
+                    v.muted = true;
+                    v.play().catch(() => {});
+                });
+            }
+            const unlockEvents = ["pointerdown", "keydown", "touchstart"];
+            function markUnlocked() {
+                soundUnlocked = true;
+                unlockEvents.forEach((t) =>
+                    window.removeEventListener(t, unlockSound, true),
+                );
+            }
+            function unlockSound(e) {
+                if (soundUnlocked) return;
+                /* The speaker button handles its own click (below). */
+                if (e && e.target.closest && e.target.closest(".sound-btn"))
+                    return;
+                markUnlocked();
+                if (soundOn && activeVideo) playWithSound(activeVideo);
+                updateSoundButtons();
+            }
+            unlockEvents.forEach((t) =>
+                window.addEventListener(t, unlockSound, true),
+            );
+
+            /* Speaker buttons (only on phones that have a video). */
+            const ICON_SPEAKER =
+                '<path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/>';
+            const svg = (inner, cls) =>
+                `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON_SPEAKER}${inner}</svg>`;
+            const soundButtons = [];
+            function updateSoundButtons() {
+                const on = soundOn && soundUnlocked;
+                soundButtons.forEach((b) => {
+                    b.classList.toggle("is-on", on);
+                    b.setAttribute("aria-pressed", String(on));
+                    b.setAttribute("aria-label", on ? "Mute video" : "Turn sound on");
+                    b.title = on ? "Mute" : "Sound on";
+                });
+            }
+            phoneVideos.forEach((item) => {
+                const b = document.createElement("button");
+                b.type = "button";
+                b.className = "sound-btn";
+                b.innerHTML =
+                    svg('<line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/>', "icon-off") +
+                    svg('<path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/>', "icon-on");
+                b.hidden = item.failed;
+                b.addEventListener("click", () => {
+                    const wasOn = soundOn && soundUnlocked;
+                    markUnlocked();
+                    soundOn = !wasOn;
+                    if (activeVideo) {
+                        if (activeVideo.paused) playWithSound(activeVideo);
+                        else activeVideo.muted = !soundOn;
+                    }
+                    updateSoundButtons();
+                });
+                item.button = b;
+                item.video.parentElement.appendChild(b);
+                soundButtons.push(b);
+            });
+            updateSoundButtons();
+
+            function loadVideo(item) {
+                const v = item.video;
+                if (item.failed || v.getAttribute("src")) return;
+                v.preload = "auto";
+                v.src = item.path;
+                if (item.time)
+                    v.addEventListener(
+                        "loadedmetadata",
+                        () => (v.currentTime = item.time),
+                        { once: true },
+                    );
+            }
+            function unloadVideo(item) {
+                const v = item.video;
+                if (!v.getAttribute("src")) return;
+                item.time = v.currentTime || 0;
+                v.pause();
+                v.classList.remove("ready");
+                v.removeAttribute("src");
+                v.load(); // releases the decoder and buffered data
+            }
+            function updateVideos() {
+                videoTick = false;
+                const vh = window.innerHeight;
+                const middle = vh / 2;
+                let active = null;
+                for (const item of phoneVideos) {
+                    const r = item.section.getBoundingClientRect();
+                    if (r.bottom > -vh && r.top < vh * 2) loadVideo(item);
+                    else unloadVideo(item);
+                    if (r.top <= middle && r.bottom >= middle) active = item;
+                }
+                activeVideo = active && !document.hidden ? active.video : null;
+                for (const item of phoneVideos) {
+                    const v = item.video;
+                    if (v === activeVideo) {
+                        if (v.paused && v.getAttribute("src")) playWithSound(v);
+                    } else if (!v.paused) v.pause();
+                }
+            }
+            let videoTick = false;
+            function requestVideoUpdate() {
+                if (videoTick) return;
+                videoTick = true;
+                requestAnimationFrame(updateVideos);
+            }
+            if (phoneVideos.length) {
+                window.addEventListener("scroll", requestVideoUpdate, {
+                    passive: true,
+                });
+                window.addEventListener("resize", requestVideoUpdate);
+                document.addEventListener("visibilitychange", () => {
+                    if (document.hidden)
+                        phoneVideos.forEach((item) => item.video.pause());
+                    else requestVideoUpdate();
+                });
+                requestVideoUpdate();
+            }
+
+            document.addEventListener("DOMContentLoaded", () => {
+                lucide.createIcons();
+                const toggle = document.getElementById("menu-toggle"),
+                    nav = document.getElementById("nav-links");
+                toggle.addEventListener("click", () => {
+                    const open = nav.classList.toggle("open");
+                    toggle.setAttribute("aria-expanded", String(open));
+                    toggle.setAttribute(
+                        "aria-label",
+                        open ? "Close navigation" : "Open navigation",
+                    );
+                });
+                nav.querySelectorAll("a").forEach((link) =>
+                    link.addEventListener("click", () => {
+                        nav.classList.remove("open");
+                        toggle.setAttribute("aria-expanded", "false");
+                        toggle.setAttribute("aria-label", "Open navigation");
+                    }),
+                );
+                const reduced = window.matchMedia(
+                    "(prefers-reduced-motion: reduce)",
+                ).matches;
+                if (!reduced && "IntersectionObserver" in window) {
+                    const observer = new IntersectionObserver(
+                        (entries) => {
+                            entries.forEach((entry) => {
+                                if (entry.isIntersecting) {
+                                    entry.target.classList.add("visible");
+                                    observer.unobserve(entry.target);
+                                }
+                            });
+                        },
+                        { threshold: 0.08 },
+                    );
+                    document
+                        .querySelectorAll(".reveal")
+                        .forEach((el) => observer.observe(el));
+                } else
+                    document
+                        .querySelectorAll(".reveal")
+                        .forEach((el) => el.classList.add("visible"));
+                document.querySelectorAll("[data-copy]").forEach((button) =>
+                    button.addEventListener("click", () => {
+                        const field = document.createElement("textarea");
+                        field.value = button.dataset.copy;
+                        field.style.position = "fixed";
+                        field.style.opacity = "0";
+                        document.body.appendChild(field);
+                        field.select();
+                        let ok = false;
+                        try {
+                            ok = document.execCommand("copy");
+                        } catch (e) {}
+                        field.remove();
+                        document.getElementById("copy-status").textContent = ok
+                            ? "Copied to clipboard."
+                            : "Could not copy automatically. Please select the text above.";
+                    }),
+                );
+                if (!reduced) {
+                    const art = document.querySelector(".hero-art");
+                    art.addEventListener("pointermove", (e) => {
+                        if (e.pointerType === "touch") return;
+                        const r = art.getBoundingClientRect(),
+                            x = (e.clientX - r.left - r.width / 2) / r.width,
+                            y = (e.clientY - r.top - r.height / 2) / r.height;
+                        art.querySelector(".hero-sticker").style.translate =
+                            `${x * 12}px ${y * 12}px`;
+                        art.querySelector(".sparkle.one").style.translate =
+                            `${x * -15}px ${y * -15}px`;
+                    });
+                    art.addEventListener("pointerleave", () => {
+                        art.querySelector(".hero-sticker").style.translate = "";
+                        art.querySelector(".sparkle.one").style.translate = "";
+                    });
+                }
+            });
+        </script>
+    </body>
+</html>
