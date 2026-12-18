@@ -290,6 +290,11 @@
                 border-top: 1px solid rgba(246, 235, 221, 0.5);
                 padding-top: 20px;
                 max-width: 540px;
+                margin-bottom: 14px;
+            }
+            .hero .micro {
+                display: block;
+                margin-bottom: clamp(22px, 3vw, 44px);
             }
             .hero-art {
                 position: relative;
@@ -377,7 +382,7 @@
             .scroll-cue {
                 position: absolute;
                 bottom: 32px;
-                left: 5vw;
+                right: 5vw;
                 display: flex;
                 align-items: center;
                 gap: 12px;
@@ -465,6 +470,42 @@
                 color: var(--red);
                 font-size: 4.5rem;
                 margin-top: 30px;
+            }
+            .about-copy .about-lead,
+            .about-copy .about-lead strong {
+                font-weight: 700;
+            }
+            .about-copy .about-more {
+                font-size: clamp(1.05rem, 1.45vw, 1.35rem);
+                line-height: 1.55;
+                margin-top: 18px;
+                opacity: 0.88;
+                max-width: 600px;
+            }
+            .about-tags {
+                list-style: none;
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+                margin: 26px 0 0;
+                padding: 0;
+            }
+            .about-tags li {
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                padding: 9px 16px;
+                border: 1.5px solid currentColor;
+                border-radius: 999px;
+                font-size: 0.95rem;
+                font-weight: 600;
+                letter-spacing: 0.02em;
+                background: rgba(246, 235, 221, 0.45);
+            }
+            .about-tags li svg {
+                width: 18px;
+                height: 18px;
+                color: var(--red);
             }
             .story-head {
                 display: flex;
@@ -600,6 +641,7 @@
                 min-height: 155px;
                 border: 2px solid var(--brown);
                 background: #fff9f0;
+                color: var(--brown);
                 box-shadow: 6px 7px 0 var(--brown);
                 display: flex;
                 flex-direction: column;
@@ -944,12 +986,15 @@
                 font-weight: 700;
             }
             .project-shaghaf .visual-poster {
-                background: var(--red);
+                background: var(--pink);
                 color: white;
             }
             .project-gb .visual-poster {
                 background: var(--red);
                 color: white;
+            }
+            .project-gb .visual-poster strong {
+                color: var(--cream);
             }
             .project-shutny .visual-poster {
                 background: var(--brown);
@@ -1380,6 +1425,317 @@
                     justify-self: center;
                 }
             }
+
+            /* =========================================================
+               Colour fixes for the Brown -> Beige -> Pink section cycle.
+               They follow the section's colour class, so they stay right
+               if a section's colour changes later.
+               ========================================================= */
+            /* Pink accent text turns red on beige and pink sections. */
+            .accent {
+                color: var(--pink);
+            }
+            .section-cream .accent,
+            .section-pink .accent,
+            .section-cream.contact h2 em,
+            .section-pink.contact h2 em,
+            .section-cream.ending .script,
+            .section-pink.ending .script {
+                color: var(--red);
+            }
+            /* Skills on pink: icon circles become beige, borders brown. */
+            .section-pink .skill-icon {
+                background: var(--cream);
+            }
+            .section-cream .skill,
+            .section-pink .skill {
+                border-color: rgba(59, 31, 23, 0.35);
+            }
+            /* Cards on brown: a dark shadow instead of the brown one. */
+            .section-dark .software,
+            .section-dark .edu-card {
+                box-shadow: 6px 7px 0 rgba(0, 0, 0, 0.35);
+            }
+            /* Contact card on beige: a lighter card so it stands out. */
+            .section-cream .contact-card {
+                background: #fff9f0;
+            }
+            /* Brand logos (circles) */
+            .brand-logo {
+                --logo-bg: #fff;
+                --logo-zoom: 1;
+                position: relative;
+                display: block;
+                flex: none;
+                width: 100%;
+                aspect-ratio: 1;
+                border-radius: 50%;
+                overflow: hidden;
+                background: var(--logo-bg);
+                border: 2px solid currentColor;
+                box-shadow: 4px 5px 0 rgba(59, 31, 23, 0.22);
+                transition:
+                    transform 0.25s ease,
+                    box-shadow 0.25s ease;
+            }
+            .brand-logo img {
+                width: 100%;
+                height: 100%;
+                object-fit: var(--logo-fit, contain);
+                transform: scale(var(--logo-zoom));
+                display: block;
+            }
+            .brand-strip {
+                list-style: none;
+                margin: clamp(34px, 4vw, 56px) auto 30px;
+                padding: 0;
+                display: grid;
+                grid-template-columns: repeat(6, minmax(0, 1fr));
+                gap: clamp(14px, 2.2vw, 34px);
+                max-width: 920px;
+            }
+            .brand-strip li {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 12px;
+                min-width: 0;
+            }
+            .brand-strip .brand-logo {
+                max-width: 118px;
+            }
+            .brand-strip a.brand-logo:hover,
+            .brand-strip a.brand-logo:focus-visible,
+            a.brand-logo--head[href]:hover,
+            a.brand-logo--head[href]:focus-visible {
+                transform: translateY(-5px) rotate(-5deg);
+                box-shadow: 6px 9px 0 rgba(59, 31, 23, 0.28);
+            }
+            .brand-strip span {
+                font-size: 0.78rem;
+                font-weight: 700;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+                line-height: 1.25;
+            }
+            .project-tag-row {
+                display: flex;
+                align-items: center;
+                gap: 14px;
+            }
+            .brand-logo--head {
+                width: 84px;
+            }
+            .section-dark .brand-logo {
+                box-shadow: 4px 5px 0 rgba(0, 0, 0, 0.35);
+            }
+            @media (max-width: 700px) {
+                .brand-strip {
+                    grid-template-columns: repeat(3, minmax(0, 1fr));
+                    gap: 26px 18px;
+                    max-width: 380px;
+                }
+                .brand-strip .brand-logo {
+                    max-width: 96px;
+                }
+                .brand-strip span {
+                    font-size: 0.7rem;
+                }
+                .brand-logo--head {
+                    width: 70px;
+                }
+            }
+            @media (max-width: 560px) {
+                /* phones: logo above the "Project 0X" pill, so long
+                   pills stay on one line and every project lines up */
+                .project-tag-row {
+                    flex-direction: column;
+                    align-items: flex-start;
+                    gap: 14px;
+                }
+            }
+            /* "Click the photos to view the full project" hint */
+            .view-hint {
+                --hint-ink: var(--red);
+                display: flex;
+                align-items: flex-start;
+                gap: 6px;
+                margin: -6px 0 6px clamp(40px, 9%, 120px);
+                pointer-events: none;
+            }
+            .section-dark .view-hint {
+                --hint-ink: var(--pink);
+            }
+            .view-hint-arrow {
+                width: clamp(92px, 9vw, 132px);
+                height: auto;
+                flex: none;
+                margin-top: 4px;
+                overflow: visible;
+            }
+            .view-hint-arrow path {
+                stroke: var(--hint-ink);
+                stroke-width: 3;
+                stroke-linecap: round;
+                stroke-linejoin: round;
+                stroke-dasharray: 1;
+                stroke-dashoffset: 1;
+            }
+            .view-hint.visible .arrow-line {
+                transition: stroke-dashoffset 1.1s ease 0.35s;
+                stroke-dashoffset: 0;
+            }
+            .view-hint.visible .arrow-head {
+                transition: stroke-dashoffset 0.3s ease 1.4s;
+                stroke-dashoffset: 0;
+            }
+            .view-hint-label {
+                display: inline-flex;
+                align-items: center;
+                gap: 12px;
+                padding: 9px 16px 9px 9px;
+                border: 1.5px solid currentColor;
+                border-radius: 999px;
+                background: rgba(255, 255, 255, 0.16);
+                backdrop-filter: blur(6px);
+                -webkit-backdrop-filter: blur(6px);
+                box-shadow: 4px 5px 0 rgba(59, 31, 23, 0.18);
+                transform: rotate(-2deg);
+                animation: hint-float 3.2s ease-in-out infinite;
+            }
+            .section-dark .view-hint-label {
+                background: rgba(246, 235, 221, 0.08);
+                box-shadow: 4px 5px 0 rgba(0, 0, 0, 0.35);
+            }
+            .view-hint-icon {
+                display: grid;
+                place-items: center;
+                width: 38px;
+                height: 38px;
+                border-radius: 50%;
+                background: var(--hint-ink);
+                color: #fff;
+                flex: none;
+            }
+            .section-dark .view-hint-icon {
+                color: var(--brown);
+            }
+            .view-hint-icon svg {
+                width: 19px;
+                height: 19px;
+            }
+            .view-hint-text {
+                display: flex;
+                flex-direction: column;
+                line-height: 1.2;
+            }
+            .view-hint-text strong {
+                font-size: 0.95rem;
+                font-weight: 700;
+            }
+            .view-hint-text > span {
+                white-space: nowrap;
+                font-size: 0.7rem;
+                font-weight: 600;
+                letter-spacing: 0.14em;
+                text-transform: uppercase;
+                opacity: 0.8;
+            }
+            .view-hint-go {
+                width: 18px;
+                height: 18px;
+                color: var(--hint-ink);
+            }
+            .hint-tap {
+                display: none;
+            }
+            @media (hover: none) {
+                .hint-click {
+                    display: none;
+                }
+                .hint-tap {
+                    display: inline;
+                }
+            }
+            @keyframes hint-float {
+                0%,
+                100% {
+                    transform: rotate(-2deg) translateY(0);
+                }
+                50% {
+                    transform: rotate(-2deg) translateY(-5px);
+                }
+            }
+            @media (max-width: 700px) {
+                .view-hint {
+                    margin: 0 0 4px 22px;
+                    gap: 2px;
+                }
+                .view-hint-arrow {
+                    width: 78px;
+                }
+                .view-hint-label {
+                    gap: 9px;
+                    padding: 7px 13px 7px 7px;
+                }
+                .view-hint-icon {
+                    width: 32px;
+                    height: 32px;
+                }
+                .view-hint-text strong {
+                    font-size: 0.85rem;
+                }
+                .view-hint-text > span {
+                    font-size: 0.6rem;
+                    letter-spacing: 0.08em;
+                }
+            }
+            @media (prefers-reduced-motion: reduce) {
+                .view-hint-label {
+                    animation: none;
+                }
+                .view-hint-arrow path {
+                    stroke-dashoffset: 0;
+                    transition: none;
+                }
+            }
+            /* two-photo projects: second, mirrored arrow to photo 2 */
+            .view-hint--double {
+                position: relative;
+            }
+            .view-hint-arrow--second {
+                transform: scaleX(-1);
+                margin-left: 2px;
+            }
+            .view-hint--double.visible .view-hint-arrow--second .arrow-line {
+                transition-delay: 0.6s;
+            }
+            .view-hint--double.visible .view-hint-arrow--second .arrow-head {
+                transition-delay: 1.65s;
+            }
+            @media (max-width: 700px) {
+                .view-hint--double {
+                    margin-bottom: 44px;
+                }
+                .view-hint-arrow--second {
+                    position: absolute;
+                    width: 58px;
+                    top: calc(100% - 4px);
+                    left: calc(50% - 30px);
+                    margin: 0;
+                }
+            }
+            /* arrow hanging below the label (set by aimHints on phones) */
+            .view-hint--below {
+                position: relative;
+                margin-bottom: 44px;
+            }
+            .view-hint--below .view-hint-arrow:not(.view-hint-arrow--second) {
+                position: absolute;
+                top: calc(100% - 4px);
+                width: 58px;
+                margin: 0;
+            }
         </style>
     </head>
     <body>
@@ -1423,19 +1779,19 @@
                         <span class="eyebrow canva-tag"
                             >A portfolio in chapters · Cairo, Egypt</span
                         >
+                        <p class="hero-sub">
+                            Digital Marketing &amp; Content Creator
+                        </p>
+                        <span class="micro"
+                            >Creative thinker. Professional overthinker. Story
+                            maker.</span
+                        >
                         <h1 id="hero-title">
                             JANA
                             <br />
                             SAFAA
                         </h1>
                         <p class="script">Janjona</p>
-                        <p class="hero-sub">
-                            Digital Marketing &amp; Content Creator · Portfolio
-                        </p>
-                        <span class="micro"
-                            >Creative thinker. Professional overthinker. Story
-                            maker.</span
-                        >
                     </div>
                     <div class="hero-art" aria-label="Portrait collage of Jana">
                         <div class="photo-back"></div>
@@ -1455,12 +1811,11 @@
                     </div>
                 </div>
                 <a class="scroll-cue canva-link" href="#hook"
-                    ><i data-lucide="arrow-down-right"></i> Scroll for the
-                    story</a
+                    ><i data-lucide="arrow-down"></i> Scroll for the story</a
                 >
             </section>
             <section
-                class="section section-pink paper hook canva-section"
+                class="section section-cream paper hook canva-section"
                 id="hook"
                 aria-labelledby="hook-title"
             >
@@ -1472,7 +1827,7 @@
                 <span class="doodle" aria-hidden="true">↘</span>
             </section>
             <section
-                class="section section-cream paper canva-section"
+                class="section section-pink paper canva-section"
                 id="about"
                 aria-labelledby="about-title"
             >
@@ -1497,13 +1852,26 @@
                             <br />
                             ME<span style="color: var(--red)">.</span>
                         </h2>
-                        <p>
-                            I’m Jana, and my friends call me Janjona. Computer
-                            Science graduate from the Arab Academy for Science,
-                            Technology &amp; Maritime Transport (AASTMT), with a
-                            passion for photography, creativity, reel making and
-                            digital marketing.
+                        <p class="about-lead">
+                            I’m Jana, a
+                            <span id="jana-age">21</span>-year-old
+                            <strong>reel maker &amp; content creator</strong>
+                            who turns everyday moments into
+                            <strong>scroll-stopping stories</strong>.
                         </p>
+                        <p class="about-more">
+                            Behind every frame there’s a camera roll that never
+                            sleeps, a head full of ideas and a soft spot for
+                            anything that makes people stop, feel and share.
+                        </p>
+                        <ul class="about-tags" aria-label="My passions">
+                            <li><i data-lucide="camera"></i> Photography</li>
+                            <li><i data-lucide="sparkles"></i> Creativity</li>
+                            <li>
+                                <i data-lucide="megaphone"></i> Digital
+                                Marketing
+                            </li>
+                        </ul>
                         <p class="script">A creative soul, always curious.</p>
                     </div>
                 </div>
@@ -1604,7 +1972,7 @@
                 </div>
             </section>
             <section
-                class="section section-dark paper canva-section"
+                class="section section-pink paper canva-section"
                 id="skills"
                 aria-labelledby="skills-title"
             >
@@ -1618,10 +1986,7 @@
                             <br />
                             SKILLS
                         </h2>
-                        <p
-                            class="script"
-                            style="color: var(--pink); font-size: 4rem"
-                        >
+                        <p class="script accent" style="font-size: 4rem">
                             made with curiosity
                         </p>
                     </div>
@@ -1665,7 +2030,7 @@
                 </div>
             </section>
             <section
-                class="section section-pink paper canva-section"
+                class="section section-dark paper canva-section"
                 id="softwares"
                 aria-labelledby="software-title"
             >
@@ -1717,7 +2082,7 @@
                 </div>
             </section>
             <section
-                class="section section-red paper contact canva-section"
+                class="section section-cream paper contact canva-section"
                 id="contact"
                 aria-labelledby="contact-title"
             >
@@ -1767,7 +2132,7 @@
                 </div>
             </section>
             <section
-                class="section section-cream paper work-intro canva-section"
+                class="section section-pink paper work-intro canva-section"
                 id="work"
                 aria-labelledby="work-title"
             >
@@ -1778,6 +2143,62 @@
                         From the first “what if?” to the final frame. A little
                         strategy, a lot of storytelling.
                     </p>
+                    <ul class="brand-strip" aria-label="Brands I worked with">
+                        <li>
+                            <a
+                                class="brand-logo"
+                                data-brand="fathy"
+                                href="#project-fathy"
+                                aria-label="Fathy Ibrahim: jump to project"
+                                ><img alt="Fathy Ibrahim logo" /></a
+                            ><span>Fathy Ibrahim</span>
+                        </li>
+                        <li>
+                            <a
+                                class="brand-logo"
+                                data-brand="beanos"
+                                href="#project-beanos"
+                                aria-label="Beano’s: jump to project"
+                                ><img alt="Beano’s logo" /></a
+                            ><span>Beano’s</span>
+                        </li>
+                        <li>
+                            <a
+                                class="brand-logo"
+                                data-brand="khamr"
+                                href="#project-khamr"
+                                aria-label="Khamr El Saleheen: jump to project"
+                                ><img alt="Khamr El Saleheen logo" /></a
+                            ><span>Khamr El Saleheen</span>
+                        </li>
+                        <li>
+                            <a
+                                class="brand-logo"
+                                data-brand="shaghaf"
+                                href="#project-shaghaf"
+                                aria-label="Shaghaf: jump to project"
+                                ><img alt="Shaghaf logo" /></a
+                            ><span>Shaghaf</span>
+                        </li>
+                        <li>
+                            <a
+                                class="brand-logo"
+                                data-brand="gb"
+                                href="#project-gb"
+                                aria-label="GB Burger: jump to project"
+                                ><img alt="GB Burger logo" /></a
+                            ><span>GB Burger</span>
+                        </li>
+                        <li>
+                            <a
+                                class="brand-logo"
+                                data-brand="shutny"
+                                href="#project-shutny"
+                                aria-label="shutny: jump to project"
+                                ><img alt="shutny logo" /></a
+                            ><span>shutny</span>
+                        </li>
+                    </ul>
                     <span
                         style="font-size: 3rem; color: var(--red)"
                         aria-hidden="true"
@@ -1786,22 +2207,47 @@
                 </div>
             </section>
             <article
-                class="section section-cream paper project canva-section"
+                class="section section-dark paper project canva-section"
                 id="project-fathy"
                 aria-labelledby="fathy-title"
             >
                 <div class="wrap">
                     <div class="project-head reveal">
                         <div>
-                            <span class="project-index eyebrow"
-                                >Project 01 / research</span
-                            >
+                            <div class="project-tag-row">
+                                <a
+                                    class="brand-logo brand-logo--head"
+                                    data-brand="fathy"
+                                    ><img alt="Fathy Ibrahim logo"
+                                /></a>
+                                <span class="project-index eyebrow"
+                                    >Project 01 / research</span
+                                >
+                            </div>
                             <h2 id="fathy-title">Fathy Ibrahim</h2>
                         </div>
                         <p class="project-summary">
                             A deep dive into heritage jewelry, the competition,
                             and the details that make a brand distinct.
                         </p>
+                    </div>
+                    <div class="view-hint view-hint--double reveal" aria-hidden="true">
+                        <svg class="view-hint-arrow" viewBox="0 0 140 110" fill="none">
+                            <path class="arrow-line" pathLength="1" d="M134 24 C 108 6, 70 8, 66 32 C 62 54, 92 56, 88 38 C 84 20, 44 24, 32 52 C 24 70, 25 86, 27 102" />
+                            <path class="arrow-head" pathLength="1" d="M16 89 L27 104 L38 90" />
+                        </svg>
+                        <span class="view-hint-label">
+                            <span class="view-hint-icon"><i data-lucide="mouse-pointer-click"></i></span>
+                            <span class="view-hint-text">
+                                <strong><span class="hint-click">Click</span><span class="hint-tap">Tap</span> the photos</strong>
+                                <span>to view the full project</span>
+                            </span>
+                            <i class="view-hint-go" data-lucide="arrow-up-right"></i>
+                        </span>
+                        <svg class="view-hint-arrow view-hint-arrow--second" viewBox="0 0 140 110" fill="none">
+                            <path class="arrow-line" pathLength="1" d="M134 24 C 108 6, 70 8, 66 32 C 62 54, 92 56, 88 38 C 84 20, 44 24, 32 52 C 24 70, 25 86, 27 102" />
+                            <path class="arrow-head" pathLength="1" d="M16 89 L27 104 L38 90" />
+                        </svg>
                     </div>
                     <div class="project-gallery two-images">
                         <figure class="visual-card large canva-card reveal">
@@ -1863,16 +2309,23 @@
                 </div>
             </article>
             <article
-                class="section section-pink paper project canva-section"
+                class="section section-cream paper project canva-section"
                 id="project-beanos"
                 aria-labelledby="beanos-title"
             >
                 <div class="wrap">
                     <div class="project-head reveal">
                         <div>
-                            <span class="project-index eyebrow"
-                                >Project 02 / strategy &amp; content</span
-                            >
+                            <div class="project-tag-row">
+                                <a
+                                    class="brand-logo brand-logo--head"
+                                    data-brand="beanos"
+                                    ><img alt="Beano’s logo"
+                                /></a>
+                                <span class="project-index eyebrow"
+                                    >Project 02 / strategy &amp; content</span
+                                >
+                            </div>
                             <h2 id="beanos-title">
                                 Beano’s Coffee
                                 <br />
@@ -1884,6 +2337,20 @@
                             awareness, engagement, and sales content for two
                             very different audiences.
                         </p>
+                    </div>
+                    <div class="view-hint reveal" aria-hidden="true">
+                        <svg class="view-hint-arrow" viewBox="0 0 140 110" fill="none">
+                            <path class="arrow-line" pathLength="1" d="M134 24 C 108 6, 70 8, 66 32 C 62 54, 92 56, 88 38 C 84 20, 44 24, 32 52 C 24 70, 25 86, 27 102" />
+                            <path class="arrow-head" pathLength="1" d="M16 89 L27 104 L38 90" />
+                        </svg>
+                        <span class="view-hint-label">
+                            <span class="view-hint-icon"><i data-lucide="mouse-pointer-click"></i></span>
+                            <span class="view-hint-text">
+                                <strong><span class="hint-click">Click</span><span class="hint-tap">Tap</span> the photos</strong>
+                                <span>to view the full project</span>
+                            </span>
+                            <i class="view-hint-go" data-lucide="arrow-up-right"></i>
+                        </span>
                     </div>
                     <div class="project-gallery">
                         <figure class="visual-card large canva-card reveal">
@@ -1946,16 +2413,24 @@
                 </div>
             </article>
             <article
-                class="section section-dark paper project canva-section"
+                class="section section-pink paper project canva-section"
                 id="project-khamr"
                 aria-labelledby="khamr-title"
             >
                 <div class="wrap">
                     <div class="project-head reveal">
                         <div>
-                            <span class="project-index eyebrow"
-                                >Project 03 / reels &amp; shooting plans</span
-                            >
+                            <div class="project-tag-row">
+                                <a
+                                    class="brand-logo brand-logo--head"
+                                    data-brand="khamr"
+                                    ><img alt="Khamr El Saleheen logo"
+                                /></a>
+                                <span class="project-index eyebrow"
+                                    >Project 03 / reels &amp; shooting
+                                    plans</span
+                                >
+                            </div>
                             <h2 id="khamr-title">
                                 Khamr El Saleheen
                                 <br />
@@ -1969,6 +2444,20 @@
                             atmosphere-first styling reel and a scripted PAS
                             reel.
                         </p>
+                    </div>
+                    <div class="view-hint reveal" aria-hidden="true">
+                        <svg class="view-hint-arrow" viewBox="0 0 140 110" fill="none">
+                            <path class="arrow-line" pathLength="1" d="M134 24 C 108 6, 70 8, 66 32 C 62 54, 92 56, 88 38 C 84 20, 44 24, 32 52 C 24 70, 25 86, 27 102" />
+                            <path class="arrow-head" pathLength="1" d="M16 89 L27 104 L38 90" />
+                        </svg>
+                        <span class="view-hint-label">
+                            <span class="view-hint-icon"><i data-lucide="mouse-pointer-click"></i></span>
+                            <span class="view-hint-text">
+                                <strong><span class="hint-click">Click</span><span class="hint-tap">Tap</span> the photos</strong>
+                                <span>to view the full project</span>
+                            </span>
+                            <i class="view-hint-go" data-lucide="arrow-up-right"></i>
+                        </span>
                     </div>
                     <div class="project-gallery">
                         <figure class="visual-card large canva-card reveal">
@@ -2031,16 +2520,23 @@
                 </div>
             </article>
             <article
-                class="section section-red paper project project-shaghaf canva-section"
+                class="section section-dark paper project project-shaghaf canva-section"
                 id="project-shaghaf"
                 aria-labelledby="shaghaf-title"
             >
                 <div class="wrap">
                     <div class="project-head reveal">
                         <div>
-                            <span class="project-index eyebrow"
-                                >Project 04 / campaign</span
-                            >
+                            <div class="project-tag-row">
+                                <a
+                                    class="brand-logo brand-logo--head"
+                                    data-brand="shaghaf"
+                                    ><img alt="Shaghaf logo"
+                                /></a>
+                                <span class="project-index eyebrow"
+                                    >Project 04 / campaign</span
+                                >
+                            </div>
                             <h2 id="shaghaf-title">Shaghaf</h2>
                         </div>
                         <p class="project-summary">
@@ -2048,6 +2544,20 @@
                             nostalgic-meets-energetic campaign for a place to
                             rediscover your flow.
                         </p>
+                    </div>
+                    <div class="view-hint reveal" aria-hidden="true">
+                        <svg class="view-hint-arrow" viewBox="0 0 140 110" fill="none">
+                            <path class="arrow-line" pathLength="1" d="M134 24 C 108 6, 70 8, 66 32 C 62 54, 92 56, 88 38 C 84 20, 44 24, 32 52 C 24 70, 25 86, 27 102" />
+                            <path class="arrow-head" pathLength="1" d="M16 89 L27 104 L38 90" />
+                        </svg>
+                        <span class="view-hint-label">
+                            <span class="view-hint-icon"><i data-lucide="mouse-pointer-click"></i></span>
+                            <span class="view-hint-text">
+                                <strong><span class="hint-click">Click</span><span class="hint-tap">Tap</span> the photos</strong>
+                                <span>to view the full project</span>
+                            </span>
+                            <i class="view-hint-go" data-lucide="arrow-up-right"></i>
+                        </span>
                     </div>
                     <div class="project-gallery">
                         <figure class="visual-card large canva-card reveal">
@@ -2110,16 +2620,23 @@
                 </div>
             </article>
             <article
-                class="section section-pink paper project project-gb canva-section"
+                class="section section-cream paper project project-gb canva-section"
                 id="project-gb"
                 aria-labelledby="gb-title"
             >
                 <div class="wrap">
                     <div class="project-head reveal">
                         <div>
-                            <span class="project-index eyebrow"
-                                >Project 05 / food content</span
-                            >
+                            <div class="project-tag-row">
+                                <a
+                                    class="brand-logo brand-logo--head"
+                                    data-brand="gb"
+                                    ><img alt="GB Burger logo"
+                                /></a>
+                                <span class="project-index eyebrow"
+                                    >Project 05 / food content</span
+                                >
+                            </div>
                             <h2 id="gb-title">GB Burger</h2>
                         </div>
                         <p class="project-summary">
@@ -2127,6 +2644,20 @@
                             appetite-first content with a plan behind every
                             post.
                         </p>
+                    </div>
+                    <div class="view-hint reveal" aria-hidden="true">
+                        <svg class="view-hint-arrow" viewBox="0 0 140 110" fill="none">
+                            <path class="arrow-line" pathLength="1" d="M134 24 C 108 6, 70 8, 66 32 C 62 54, 92 56, 88 38 C 84 20, 44 24, 32 52 C 24 70, 25 86, 27 102" />
+                            <path class="arrow-head" pathLength="1" d="M16 89 L27 104 L38 90" />
+                        </svg>
+                        <span class="view-hint-label">
+                            <span class="view-hint-icon"><i data-lucide="mouse-pointer-click"></i></span>
+                            <span class="view-hint-text">
+                                <strong><span class="hint-click">Click</span><span class="hint-tap">Tap</span> the photos</strong>
+                                <span>to view the full project</span>
+                            </span>
+                            <i class="view-hint-go" data-lucide="arrow-up-right"></i>
+                        </span>
                     </div>
                     <div class="project-gallery">
                         <figure class="visual-card large canva-card reveal">
@@ -2197,17 +2728,24 @@
                 </div>
             </article>
             <article
-                class="section section-dark paper project project-shutny canva-section"
+                class="section section-pink paper project project-shutny canva-section"
                 id="project-shutny"
                 aria-labelledby="shutny-title"
             >
                 <div class="wrap">
                     <div class="project-head reveal">
                         <div>
-                            <span class="project-index eyebrow"
-                                >Project 06 / social design</span
-                            >
-                            <h2 id="shutny-title">shutny_</h2>
+                            <div class="project-tag-row">
+                                <a
+                                    class="brand-logo brand-logo--head"
+                                    data-brand="shutny"
+                                    ><img alt="shutny logo"
+                                /></a>
+                                <span class="project-index eyebrow"
+                                    >Project 06 / social design</span
+                                >
+                            </div>
+                            <h2 id="shutny-title">shutny</h2>
                         </div>
                         <p class="project-summary">
                             Six Khaleeji abaya posts for the Gulf — elegant
@@ -2215,12 +2753,30 @@
                             regional voice.
                         </p>
                     </div>
+                    <div class="view-hint view-hint--double reveal" aria-hidden="true">
+                        <svg class="view-hint-arrow" viewBox="0 0 140 110" fill="none">
+                            <path class="arrow-line" pathLength="1" d="M134 24 C 108 6, 70 8, 66 32 C 62 54, 92 56, 88 38 C 84 20, 44 24, 32 52 C 24 70, 25 86, 27 102" />
+                            <path class="arrow-head" pathLength="1" d="M16 89 L27 104 L38 90" />
+                        </svg>
+                        <span class="view-hint-label">
+                            <span class="view-hint-icon"><i data-lucide="mouse-pointer-click"></i></span>
+                            <span class="view-hint-text">
+                                <strong><span class="hint-click">Click</span><span class="hint-tap">Tap</span> the photos</strong>
+                                <span>to view the full project</span>
+                            </span>
+                            <i class="view-hint-go" data-lucide="arrow-up-right"></i>
+                        </span>
+                        <svg class="view-hint-arrow view-hint-arrow--second" viewBox="0 0 140 110" fill="none">
+                            <path class="arrow-line" pathLength="1" d="M134 24 C 108 6, 70 8, 66 32 C 62 54, 92 56, 88 38 C 84 20, 44 24, 32 52 C 24 70, 25 86, 27 102" />
+                            <path class="arrow-head" pathLength="1" d="M16 89 L27 104 L38 90" />
+                        </svg>
+                    </div>
                     <div class="project-gallery two-images">
                         <figure class="visual-card large canva-card reveal">
                             <img
                                 id="shutny-project-image"
                                 class="canva-image"
-                                alt="Person wearing a brown abaya from Jana's shutny_ Instagram designs"
+                                alt="Person wearing a brown abaya from Jana's shutny Instagram designs"
                                 loading="lazy"
                             />
                             <figcaption>from morning to evening</figcaption>
@@ -2229,7 +2785,7 @@
                             <img
                                 id="shutny-second-image"
                                 class="canva-image"
-                                alt="Abaya visual from Jana's shutny_ Instagram designs"
+                                alt="Abaya visual from Jana's shutny Instagram designs"
                                 loading="lazy"
                             />
                             <figcaption>every fold matters</figcaption>
@@ -2272,7 +2828,7 @@
                 </div>
             </article>
             <section
-                class="section section-cream paper ending canva-section"
+                class="section section-dark paper ending canva-section"
                 id="ending"
                 aria-labelledby="ending-title"
             >
@@ -2301,6 +2857,22 @@
             const heroPhoto = "assets/jana_1.jpeg"; // also used, faded, as the hero background
             const aboutPhoto = "assets/jana_2.jpeg";
 
+            /* About me age: calculated automatically from this date
+               (YYYY-MM-DD) and updated on every birthday. */
+            const birthDate = "2005-01-09";
+            (function setAge() {
+                const el = document.getElementById("jana-age");
+                const [y, m, d] = birthDate.split("-").map(Number);
+                const now = new Date();
+                let age = now.getFullYear() - y;
+                if (
+                    now.getMonth() + 1 < m ||
+                    (now.getMonth() + 1 === m && now.getDate() < d)
+                )
+                    age--;
+                if (el && age > 0) el.textContent = age;
+            })();
+
             const fathyMainImage = "assets/jewelery_1.jpeg";
             const fathySecondImage = "assets/jewelery_2.jpeg"; // middle frame (no phone for Fathy)
 
@@ -2324,6 +2896,48 @@
             const shutnySecondImage = "assets/shuyny_2.png"; // middle frame (no phone for shutny_)
 
             /* =========================================================
+               BRAND LOGOS: the circles in "My Work" and next to each
+               project title.
+                 src  = logo image path
+                 bg   = colour of the circle behind the logo
+                 zoom = logo size inside the circle (1 = fits exactly;
+                        bigger = larger logo; lower it if a logo is cut)
+                 fit  = "contain" (whole image) or "cover" (fill circle)
+               ========================================================= */
+            const fathyLogo = "assets/fathy-ibrahim.png";
+            const beanosLogo = "assets/beanos.jpg";
+            const khamrLogo = "assets/khamr-elsaleheen.jpg";
+            const shaghafLogo = "assets/Shaghaf.jpg";
+            const gbLogo = "assets/GB-burger.jpg";
+            const shutnyLogo = "assets/Shutny.png";
+
+            /* Instagram link for each brand: clicking its logo opens it
+               in a new tab. Leave "" for no link (the My Work circle then
+               just scrolls to that project). */
+            const fathyInstagram =
+                "https://www.instagram.com/fathyibrahimjewelry/";
+            const beanosInstagram = "https://www.instagram.com/beanoscafe/";
+            const khamrInstagram =
+                "https://www.instagram.com/z_khamr.elsaleheen/";
+            const shaghafInstagram = "https://www.instagram.com/shaghaf.space/";
+            const gbInstagram = "https://www.instagram.com/gb.burgereg/";
+            const shutnyInstagram = "https://www.instagram.com/shutny_/";
+
+            const brandLogos = {
+                fathy: { src: fathyLogo, link: fathyInstagram, bg: "#ffffff", zoom: 0.98 },
+                beanos: { src: beanosLogo, link: beanosInstagram, bg: "#ffffff", zoom: 1.18 },
+                khamr: {
+                    src: khamrLogo, link: khamrInstagram,
+                    bg: "#093d17",
+                    zoom: 1.04,
+                    fit: "cover",
+                },
+                shaghaf: { src: shaghafLogo, link: shaghafInstagram, bg: "#fefde1", zoom: 1.2 },
+                gb: { src: gbLogo, link: gbInstagram, bg: "#ffffff", zoom: 0.92 },
+                shutny: { src: shutnyLogo, link: shutnyInstagram, bg: "#ffffff", zoom: 1.2 },
+            };
+
+            /* =========================================================
                IMAGE LINKS: where each image goes when it is clicked.
                Links open in a new tab.
                Leave "" for an image that should not be clickable.
@@ -2331,27 +2945,20 @@
             const heroPhotoLink = "";
             const aboutPhotoLink = "";
 
-            const fathyMainImageLink =
-                "https://www.canva.com/d/WX1aOv3PsHK3cGH";
-            const fathySecondImageLink =
-                "https://www.canva.com/d/WX1aOv3PsHK3cGH";
+            const fathyMainImageLink = "https://canva.link/uktarmlax1ekjli";
+            const fathySecondImageLink = "https://canva.link/uktarmlax1ekjli";
 
-            const beanosMainImageLink =
-                "https://www.canva.com/d/s4HrFiJpeUq6Vq9";
+            const beanosMainImageLink = "https://canva.link/4j6v7qwv5s2iwb3";
 
-            const khamrMainImageLink =
-                "https://www.canva.com/d/pOslyfhYuVeXOW6";
+            const khamrMainImageLink = "https://canva.link/64e1ibegt0re5yo";
 
-            const shaghafMainImageLink =
-                "https://www.canva.com/d/TLmTkw3Q2-ceUMq";
+            const shaghafMainImageLink = "https://canva.link/u83hopb7asagg1r";
 
-            const gbMainImageLink = "https://www.canva.com/d/0tm5lZ3N4hfrbhF";
-            const gbSecondImageLink = "https://www.canva.com/d/0tm5lZ3N4hfrbhF";
+            const gbMainImageLink = "https://canva.link/mtm3fkb82lh9ygi";
+            const gbSecondImageLink = "https://canva.link/mtm3fkb82lh9ygi";
 
-            const shutnyMainImageLink =
-                "https://www.canva.com/d/3tf_iUJTGyHL4sz";
-            const shutnySecondImageLink =
-                "https://www.canva.com/d/3tf_iUJTGyHL4sz";
+            const shutnyMainImageLink = "https://canva.link/mg6pkavi2771a62";
+            const shutnySecondImageLink = "https://canva.link/mg6pkavi2771a62";
 
             /* =========================================================
                POSTER IMAGES: the coloured text cards (class="visual-poster").
@@ -2408,6 +3015,121 @@
                 const img = document.getElementById(id);
                 if (img) img.src = path;
             }
+            /* Brand logo circles */
+            document
+                .querySelectorAll(".brand-logo[data-brand]")
+                .forEach((el) => {
+                    const logo = brandLogos[el.dataset.brand];
+                    const img = el.querySelector("img");
+                    if (!logo || !logo.src) {
+                        el.closest("li")?.remove();
+                        if (el.isConnected) el.remove();
+                        return;
+                    }
+                    img.src = logo.src;
+                    el.style.setProperty("--logo-bg", logo.bg || "#fff");
+                    el.style.setProperty("--logo-zoom", logo.zoom || 1);
+                    el.style.setProperty("--logo-fit", logo.fit || "contain");
+                    if (logo.link) {
+                        el.href = logo.link;
+                        el.target = "_blank";
+                        el.rel = "noopener";
+                        el.title = "Instagram";
+                        el.setAttribute(
+                            "aria-label",
+                            img.alt.replace(/ logo$/, "") +
+                                " on Instagram (opens in a new tab)",
+                        );
+                    }
+                });
+            /* Aim the "Click the photos" arrows at their photos, at any
+               screen width (re-aimed when the window is resized and
+               when the photos finish loading). */
+            const TIP = 27 / 140; // arrow tip position inside the drawing
+            function aimHints() {
+                document.querySelectorAll(".view-hint").forEach((hint) => {
+                    const gallery = hint.nextElementSibling;
+                    if (!gallery) return;
+                    const photos = gallery.querySelectorAll(".visual-card");
+                    const a1 = hint.querySelector(
+                        ".view-hint-arrow:not(.view-hint-arrow--second)",
+                    );
+                    const a2 = hint.querySelector(".view-hint-arrow--second");
+                    const label = hint.querySelector(".view-hint-label");
+                    hint.style.marginLeft = "";
+                    hint.classList.remove("view-hint--below");
+                    a1 && (a1.style.left = "");
+                    if (a2) a2.style.marginLeft = a2.style.left = "";
+                    if (!photos[0] || !a1) return;
+
+                    const box = hint.parentElement.getBoundingClientRect();
+                    const base = parseFloat(getComputedStyle(hint).marginLeft);
+                    const tipX = (a) => {
+                        const r = a.getBoundingClientRect();
+                        return r.left + r.width * TIP;
+                    };
+                    const aimAt = (photo) => {
+                        const r = photo.getBoundingClientRect();
+                        return r.left + r.width * 0.32;
+                    };
+
+                    // 1) slide the whole hint so arrow 1 lands on photo 1
+                    const want1 = aimAt(photos[0]);
+                    let shift = want1 - tipX(a1);
+                    const inline = a2 && getComputedStyle(a2).position !== "absolute";
+                    const rightEdge = (inline ? a2 : label).getBoundingClientRect().right;
+                    shift = Math.min(shift, box.right - rightEdge);
+                    shift = Math.max(shift, -base);
+                    hint.style.marginLeft = base + shift + "px";
+
+                    // no room beside the label (photo sits under it, on
+                    // phones): hang arrow 1 below the label instead
+                    const p1 = photos[0].getBoundingClientRect();
+                    if (tipX(a1) < p1.left + p1.width * 0.1) {
+                        hint.style.marginLeft = "";
+                        hint.classList.add("view-hint--below");
+                        const h = hint.getBoundingClientRect();
+                        const w = a1.getBoundingClientRect().width;
+                        let left = want1 - h.left - w * TIP;
+                        left = Math.max(0, Math.min(left, box.right - h.left - w));
+                        a1.style.left = left + "px";
+                    }
+
+                    // 2) arrow 2 lands on photo 2
+                    if (a2 && photos[1]) {
+                        const r2 = a2.getBoundingClientRect();
+                        const r = photos[1].getBoundingClientRect();
+                        const want = r.left + r.width * 0.55;
+                        const tip2 = r2.left + r2.width * (1 - TIP); // mirrored
+                        if (inline) {
+                            const room = box.right - r2.right;
+                            const m = Math.max(2, Math.min(2 + want - tip2, 2 + room));
+                            a2.style.marginLeft = m + "px";
+                        } else {
+                            const h = hint.getBoundingClientRect();
+                            let left = want - h.left - r2.width * (1 - TIP);
+                            left = Math.max(0, Math.min(left, box.right - h.left - r2.width));
+                            a2.style.left = left + "px";
+                        }
+                    }
+                });
+            }
+            let aimQueued = false;
+            const queueAim = () => {
+                if (aimQueued) return;
+                aimQueued = true;
+                requestAnimationFrame(() => {
+                    aimQueued = false;
+                    aimHints();
+                });
+            };
+            window.addEventListener("resize", queueAim);
+            window.addEventListener("load", queueAim);
+            document.fonts?.ready.then(queueAim);
+            document
+                .querySelectorAll(".project-gallery img")
+                .forEach((img) => img.addEventListener("load", queueAim));
+            queueAim();
             /* Hero background = faded copy of the hero photo. */
             document
                 .getElementById("home")
@@ -2584,7 +3306,10 @@
                 soundButtons.forEach((b) => {
                     b.classList.toggle("is-on", on);
                     b.setAttribute("aria-pressed", String(on));
-                    b.setAttribute("aria-label", on ? "Mute video" : "Turn sound on");
+                    b.setAttribute(
+                        "aria-label",
+                        on ? "Mute video" : "Turn sound on",
+                    );
                     b.title = on ? "Mute" : "Sound on";
                 });
             }
@@ -2593,8 +3318,14 @@
                 b.type = "button";
                 b.className = "sound-btn";
                 b.innerHTML =
-                    svg('<line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/>', "icon-off") +
-                    svg('<path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/>', "icon-on");
+                    svg(
+                        '<line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/>',
+                        "icon-off",
+                    ) +
+                    svg(
+                        '<path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/>',
+                        "icon-on",
+                    );
                 b.hidden = item.failed;
                 b.addEventListener("click", () => {
                     const wasOn = soundOn && soundUnlocked;
